@@ -204,7 +204,7 @@ export default function CheckoutModal() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full py-3.5 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white shadow-[0_6px_14px_rgba(79,45,28,0.22)] active:scale-95 text-xs font-bold transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer disabled:opacity-50"
+              className="w-full py-3.5 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-white shadow-[0_6px_14px_rgba(79,45,28,0.22)] active:scale-95 text-xs font-bold transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer disabled:opacity-50"
             >
               {isSubmitting ? (
                 <>

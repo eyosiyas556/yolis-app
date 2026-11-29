@@ -32,7 +32,7 @@ export default function WelcomeProductsMarquee() {
             type="button"
             onClick={() => openAuthModal("register")}
             aria-label="Unlock wholesale catalog"
-            className="w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-white shadow-xs flex items-center justify-center shrink-0 transition cursor-pointer"
+            className="w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-white shadow-xs flex items-center justify-center shrink-0 transition cursor-pointer"
           >
             <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
           </button>
@@ -61,7 +61,7 @@ export default function WelcomeProductsMarquee() {
                       loading="lazy"
                     />
                     <div className="absolute top-2 left-2 sm:top-2.5 sm:left-2.5">
-                      <span className="text-[8px] sm:text-[9px] font-extrabold uppercase tracking-wider px-1.5 py-0.5 rounded-full bg-[#8ec5ff] text-white shadow-xs">
+                      <span className="text-[8px] sm:text-[9px] font-extrabold uppercase tracking-wider px-1.5 py-0.5 rounded-full bg-[#4F2D1C] text-white shadow-xs">
                         {badgeLabel}
                       </span>
                     </div>

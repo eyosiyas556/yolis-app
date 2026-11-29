@@ -480,7 +480,7 @@ export default function MobileHomeView() {
               type="button"
               onClick={() => setSearchOpen((prev) => !prev)}
               aria-label="Search salon equipment"
-              className="w-9 h-9 rounded-full bg-[#2D1C14]/80 hover:bg-[#8ec5ff] border border-white/10 flex items-center justify-center text-[#FFFFFF] active:scale-95 transition-transform cursor-pointer shadow-xs"
+              className="w-9 h-9 rounded-full bg-[#2D1C14]/80 hover:bg-[#4F2D1C] border border-white/10 flex items-center justify-center text-[#FFFFFF] active:scale-95 transition-transform cursor-pointer shadow-xs"
             >
               {searchOpen ? (
                 <X className="w-4 h-4 stroke-[2.2]" />
@@ -494,7 +494,7 @@ export default function MobileHomeView() {
               type="button"
               onClick={() => setIsCartOpen(true)}
               aria-label="Cart"
-              className="relative w-9 h-9 rounded-full bg-[#2D1C14]/80 hover:bg-[#8ec5ff] border border-white/10 flex items-center justify-center text-[#FFFFFF] active:scale-95 transition-transform cursor-pointer shadow-xs"
+              className="relative w-9 h-9 rounded-full bg-[#2D1C14]/80 hover:bg-[#4F2D1C] border border-white/10 flex items-center justify-center text-[#FFFFFF] active:scale-95 transition-transform cursor-pointer shadow-xs"
             >
               <ShoppingCart className="w-4 h-4 stroke-[2.2]" />
               {cartCount > 0 && (
@@ -509,7 +509,7 @@ export default function MobileHomeView() {
               <button
                 type="button"
                 onClick={() => setProfileMenuOpen((prev) => !prev)}
-                className="h-9 pl-1.5 pr-2.5 rounded-full bg-[#2D1C14]/80 hover:bg-[#8ec5ff] border border-white/10 shadow-xs active:scale-95 flex items-center gap-1.5 transition-all cursor-pointer text-[#FFFFFF]"
+                className="h-9 pl-1.5 pr-2.5 rounded-full bg-[#2D1C14]/80 hover:bg-[#4F2D1C] border border-white/10 shadow-xs active:scale-95 flex items-center gap-1.5 transition-all cursor-pointer text-[#FFFFFF]"
               >
                 <span className="w-6 h-6 rounded-full bg-[#FAF6F0] text-[#4F2D1C] text-[10px] font-extrabold flex items-center justify-center shrink-0">
                   {initials}
@@ -535,7 +535,7 @@ export default function MobileHomeView() {
               {profileMenuOpen && (
                 <div className="absolute right-0 mt-2.5 w-64 rounded-[26px] bg-[#FFFFFF] p-2.5 border border-[#4F2D1C]/10 shadow-[0_18px_40px_-10px_rgba(79,45,28,0.22)] z-50">
                   <div className="rounded-2xl bg-[#FAF6F0] p-3.5 flex items-center gap-3">
-                    <div className="w-11 h-11 rounded-full bg-[#8ec5ff] text-[#FFFFFF] text-sm font-extrabold flex items-center justify-center shrink-0 shadow-xs">
+                    <div className="w-11 h-11 rounded-full bg-[#4F2D1C] text-[#FFFFFF] text-sm font-extrabold flex items-center justify-center shrink-0 shadow-xs">
                       {initials}
                     </div>
                     <div className="min-w-0">
@@ -580,7 +580,7 @@ export default function MobileHomeView() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search salon equipment, hair steamers, facial machines, vanity mirrors..."
-              className="w-full h-10 pl-10 pr-9 rounded-full bg-[#8ec5ff] border border-white/15 text-xs text-[#FFFFFF] placeholder:text-white/50 focus:outline-none focus:border-white/40 shadow-inner"
+              className="w-full h-10 pl-10 pr-9 rounded-full bg-[#4F2D1C] border border-white/15 text-xs text-[#FFFFFF] placeholder:text-white/50 focus:outline-none focus:border-white/40 shadow-inner"
             />
             {searchQuery && (
               <button
@@ -633,7 +633,7 @@ export default function MobileHomeView() {
                 }}
                 aria-label="Create New Order"
                 title="Create New Order"
-                className="w-8.5 h-8.5 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FAF6F0] flex items-center justify-center shadow-xs active:scale-95 transition-all cursor-pointer shrink-0"
+                className="w-8.5 h-8.5 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-[#FAF6F0] flex items-center justify-center shadow-xs active:scale-95 transition-all cursor-pointer shrink-0"
               >
                 <Plus className="w-4 h-4 stroke-[2.6]" />
               </button>
@@ -658,7 +658,7 @@ export default function MobileHomeView() {
                     setActiveBottomTab("products");
                     document.getElementById("catalog-grid")?.scrollIntoView({ behavior: "smooth" });
                   }}
-                  className="w-full py-2.5 px-4 rounded-xl bg-[#8ec5ff] text-[#FFFFFF] text-xs font-bold hover:bg-[#8ec5ff] transition cursor-pointer shadow-md active:scale-98"
+                  className="w-full py-2.5 px-4 rounded-xl bg-[#4F2D1C] text-[#FFFFFF] text-xs font-bold hover:bg-[#4F2D1C] transition cursor-pointer shadow-md active:scale-98"
                 >
                   Browse Salon Equipment
                 </button>
@@ -738,7 +738,7 @@ export default function MobileHomeView() {
                     setOrderSearchQuery("");
                     setActiveBottomTab("products");
                   }}
-                  className="px-4 py-2 rounded-full bg-[#8ec5ff] text-[#FFFFFF] text-xs font-extrabold hover:bg-[#8ec5ff] transition cursor-pointer shadow-xs"
+                  className="px-4 py-2 rounded-full bg-[#4F2D1C] text-[#FFFFFF] text-xs font-extrabold hover:bg-[#4F2D1C] transition cursor-pointer shadow-xs"
                 >
                   Browse Equipment Catalog
                 </button>
@@ -770,7 +770,7 @@ export default function MobileHomeView() {
                           {/* Connecting Line */}
                           <div className="absolute top-3 left-8 right-8 h-0.5 bg-[#4F2D1C]/15 -z-0" />
                           <div
-                            className="absolute top-3 left-8 h-0.5 bg-[#8ec5ff] -z-0 transition-all duration-300"
+                            className="absolute top-3 left-8 h-0.5 bg-[#4F2D1C] -z-0 transition-all duration-300"
                             style={{
                               width:
                                 step === 3
@@ -786,7 +786,7 @@ export default function MobileHomeView() {
                             <div
                               className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold shadow-xs ${
                                 step >= 1
-                                  ? "bg-[#8ec5ff] text-white"
+                                  ? "bg-[#4F2D1C] text-white"
                                   : "bg-[#FAF6F0] text-[#4F2D1C]/50 border border-[#4F2D1C]/20"
                               }`}
                             >
@@ -803,7 +803,7 @@ export default function MobileHomeView() {
                             <div
                               className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold shadow-xs ${
                                 step >= 2
-                                  ? "bg-[#8ec5ff] text-white"
+                                  ? "bg-[#4F2D1C] text-white"
                                   : "bg-[#FAF6F0] text-[#4F2D1C]/50 border border-[#4F2D1C]/20"
                               }`}
                             >
@@ -880,7 +880,7 @@ export default function MobileHomeView() {
                                 addToCart(item.product, item.quantity || 1);
                                 setIsCartOpen(true);
                               }}
-                              className="px-2.5 py-1 rounded-full bg-[#FAF6F0] hover:bg-[#8ec5ff] hover:text-white text-[#4F2D1C] text-[10px] font-extrabold border border-[#4F2D1C]/15 transition flex items-center gap-1 shrink-0 cursor-pointer"
+                              className="px-2.5 py-1 rounded-full bg-[#FAF6F0] hover:bg-[#4F2D1C] hover:text-white text-[#4F2D1C] text-[10px] font-extrabold border border-[#4F2D1C]/15 transition flex items-center gap-1 shrink-0 cursor-pointer"
                             >
                               <Repeat className="w-2.5 h-2.5" />
                               <span>Reorder</span>
@@ -947,7 +947,7 @@ export default function MobileHomeView() {
 
           {/* Centered Slider Indicator Dots Outside Hero */}
           <div className="flex items-center justify-center gap-1.5 mt-2.5">
-            <span className="w-2.5 h-2 rounded-full bg-[#8ec5ff]" />
+            <span className="w-2.5 h-2 rounded-full bg-[#4F2D1C]" />
             <span className="w-1.5 h-1.5 rounded-full bg-[#4F2D1C]/25" />
           </div>
         </div>
@@ -1124,7 +1124,7 @@ export default function MobileHomeView() {
                   setActiveBottomTab("products");
                   document.getElementById("catalog-grid")?.scrollIntoView({ behavior: "smooth" });
                 }}
-                className="inline-flex px-5 py-2.5 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] text-xs font-bold active:scale-95 transition-all cursor-pointer shadow-sm"
+                className="inline-flex px-5 py-2.5 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-[#FFFFFF] text-xs font-bold active:scale-95 transition-all cursor-pointer shadow-sm"
               >
                 Browse All Equipment
               </button>
@@ -1210,7 +1210,7 @@ export default function MobileHomeView() {
                         type="button"
                         onClick={() => handleAdd(product)}
                         aria-label={`Add ${product.name} to Cart`}
-                        className="w-9 h-9 rounded-xl bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] shadow-[0_4px_10px_rgba(79,45,28,0.22)] active:scale-95 flex items-center justify-center shrink-0 transition-all cursor-pointer"
+                        className="w-9 h-9 rounded-xl bg-[#4F2D1C] hover:bg-[#4F2D1C] text-[#FFFFFF] shadow-[0_4px_10px_rgba(79,45,28,0.22)] active:scale-95 flex items-center justify-center shrink-0 transition-all cursor-pointer"
                       >
                         {isAdded ? (
                           <Check className="w-4 h-4 text-[#FFFFFF]" />
@@ -1252,7 +1252,7 @@ export default function MobileHomeView() {
             }}
             className={`flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeBottomTab === "home"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >
@@ -1271,7 +1271,7 @@ export default function MobileHomeView() {
             }}
             className={`flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeBottomTab === "products"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >
@@ -1290,7 +1290,7 @@ export default function MobileHomeView() {
             }}
             className={`relative flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeBottomTab === "wishlist"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >
@@ -1321,7 +1321,7 @@ export default function MobileHomeView() {
             }}
             className={`relative flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeBottomTab === "orders"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >
@@ -1345,7 +1345,7 @@ export default function MobileHomeView() {
             }}
             className={`flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeBottomTab === "account"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >

@@ -60,7 +60,7 @@ export default function CategorySlider() {
                 <div
                   className={`w-5 h-5 rounded-full flex items-center justify-center transition-all ${
                     isSelected
-                      ? "bg-[#8ec5ff] text-white"
+                      ? "bg-[#4F2D1C] text-white"
                       : "bg-[#FAF6F0] text-[#4F2D1C] group-hover:translate-x-0.5"
                   }`}
                 >

@@ -79,7 +79,7 @@ export default function MobileBottomNav() {
               {tab.label}
             </span>
             {isActive && (
-              <span className="w-1 h-1 rounded-full bg-[#8ec5ff] absolute -bottom-0.5" />
+              <span className="w-1 h-1 rounded-full bg-[#4F2D1C] absolute -bottom-0.5" />
             )}
           </button>
         );

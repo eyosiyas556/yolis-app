@@ -133,7 +133,7 @@ export default function ProductCard({ product }: { product: Product }) {
               ? "bg-stone-200 text-stone-500 cursor-not-allowed"
               : justAdded
               ? "bg-emerald-700 text-white shadow-xs"
-              : "bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white shadow-[0_4px_14px_rgba(79,45,28,0.18),inset_0_1px_2px_rgba(255,255,255,0.2)]"
+              : "bg-[#4F2D1C] hover:bg-[#4F2D1C] text-white shadow-[0_4px_14px_rgba(79,45,28,0.18),inset_0_1px_2px_rgba(255,255,255,0.2)]"
           }`}
         >
           {justAdded ? (

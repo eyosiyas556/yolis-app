@@ -51,7 +51,7 @@ export function CustomerProfileDropdown({
         onClick={() => setIsOpen((prev) => !prev)}
         className={`h-9 pl-1.5 pr-2.5 rounded-full active:scale-95 flex items-center gap-1.5 transition-all cursor-pointer ${
           isDark
-            ? "bg-[#2D1C14]/80 hover:bg-[#8ec5ff] border border-white/10 text-[#FFFFFF] shadow-xs"
+            ? "bg-[#2D1C14]/80 hover:bg-[#4F2D1C] border border-white/10 text-[#FFFFFF] shadow-xs"
             : "bg-[#FFFFFF] hover:bg-[#FCFAF6] border border-[#4F2D1C]/12 text-[#4F2D1C] shadow-[0_4px_12px_-2px_rgba(79,45,28,0.08)]"
         }`}
       >
@@ -59,7 +59,7 @@ export function CustomerProfileDropdown({
           className={`w-6 h-6 rounded-full text-[10px] font-extrabold flex items-center justify-center shrink-0 ${
             isDark
               ? "bg-[#FAF6F0] text-[#4F2D1C]"
-              : "bg-[#8ec5ff] text-[#FFFFFF]"
+              : "bg-[#4F2D1C] text-[#FFFFFF]"
           }`}
         >
           {initials}
@@ -91,7 +91,7 @@ export function CustomerProfileDropdown({
         <div className="absolute right-0 mt-2.5 w-64 rounded-[26px] bg-[#FFFFFF] p-2.5 border border-[#4F2D1C]/10 shadow-[0_18px_40px_-10px_rgba(79,45,28,0.22)] z-50 animate-in fade-in zoom-in-95 duration-150 select-none">
           {/* Top Cream User Identity Card */}
           <div className="rounded-2xl bg-[#FAF6F0] p-3.5 flex items-center gap-3">
-            <div className="w-11 h-11 rounded-full bg-[#8ec5ff] text-[#FFFFFF] text-sm font-extrabold flex items-center justify-center shrink-0 shadow-xs">
+            <div className="w-11 h-11 rounded-full bg-[#4F2D1C] text-[#FFFFFF] text-sm font-extrabold flex items-center justify-center shrink-0 shadow-xs">
               {initials}
             </div>
             <div className="min-w-0">

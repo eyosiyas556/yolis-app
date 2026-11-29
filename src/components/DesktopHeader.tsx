@@ -124,7 +124,7 @@ export default function DesktopHeader({ isWelcomePreview }: { isWelcomePreview?:
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search salon equipment, hair steamers, facial machines, vanity mirrors..."
-                className="w-full pl-11 pr-4 py-2.5 bg-[#2D1C14]/80 hover:bg-[#8ec5ff] focus:bg-[#8ec5ff] rounded-full text-xs text-white placeholder-white/50 focus:outline-none focus:ring-1 focus:ring-white/30 transition shadow-xs border border-white/15"
+                className="w-full pl-11 pr-4 py-2.5 bg-[#2D1C14]/80 hover:bg-[#4F2D1C] focus:bg-[#4F2D1C] rounded-full text-xs text-white placeholder-white/50 focus:outline-none focus:ring-1 focus:ring-white/30 transition shadow-xs border border-white/15"
               />
             </div>
           </div>
@@ -139,7 +139,7 @@ export default function DesktopHeader({ isWelcomePreview }: { isWelcomePreview?:
                 type="button"
                 onClick={() => setIsWishlistOpen(true)}
                 aria-label="Shopping Wishlist"
-                className="relative flex items-center gap-2 px-3.5 py-2 bg-[#2D1C14]/80 hover:bg-[#8ec5ff] rounded-full transition cursor-pointer shadow-xs border border-white/15 text-white active:scale-95"
+                className="relative flex items-center gap-2 px-3.5 py-2 bg-[#2D1C14]/80 hover:bg-[#4F2D1C] rounded-full transition cursor-pointer shadow-xs border border-white/15 text-white active:scale-95"
               >
                 <Heart
                   className={`w-4 h-4 transition-colors ${
@@ -157,7 +157,7 @@ export default function DesktopHeader({ isWelcomePreview }: { isWelcomePreview?:
               <button
                 onClick={() => setIsCartOpen(true)}
                 aria-label="Shopping Cart"
-                className="relative flex items-center gap-2 px-4 py-2 bg-[#2D1C14]/80 hover:bg-[#8ec5ff] rounded-full transition cursor-pointer shadow-xs border border-white/15 text-white active:scale-95"
+                className="relative flex items-center gap-2 px-4 py-2 bg-[#2D1C14]/80 hover:bg-[#4F2D1C] rounded-full transition cursor-pointer shadow-xs border border-white/15 text-white active:scale-95"
               >
                 <ShoppingCart className="w-4 h-4 text-white" />
                 <span className="text-xs font-bold text-white hidden sm:inline">Cart</span>
@@ -173,7 +173,7 @@ export default function DesktopHeader({ isWelcomePreview }: { isWelcomePreview?:
                 <button
                   type="button"
                   onClick={() => setIsAccountDropdownOpen(!isAccountDropdownOpen)}
-                  className="flex items-center gap-2 pl-1.5 pr-3 py-1.5 rounded-full bg-[#2D1C14]/80 hover:bg-[#8ec5ff] transition cursor-pointer shadow-xs border border-white/15 text-white active:scale-95"
+                  className="flex items-center gap-2 pl-1.5 pr-3 py-1.5 rounded-full bg-[#2D1C14]/80 hover:bg-[#4F2D1C] transition cursor-pointer shadow-xs border border-white/15 text-white active:scale-95"
                   aria-expanded={isAccountDropdownOpen}
                 >
                   <div className="w-7 h-7 rounded-full bg-[#FAF6F0] text-[#4F2D1C] font-bold flex items-center justify-center text-xs shadow-xs overflow-hidden ring-1 ring-white/20">
@@ -196,7 +196,7 @@ export default function DesktopHeader({ isWelcomePreview }: { isWelcomePreview?:
                 {isAccountDropdownOpen && (
                   <div className="absolute right-0 mt-2 w-64 bg-white rounded-2xl shadow-xl p-2 z-50 animate-in fade-in zoom-in-95 duration-150 border border-[#4F2D1C]/15 text-[#4F2D1C]">
                     <div className="px-3 py-2.5 bg-[#FAF6F0] rounded-xl mb-1.5 flex items-center gap-2.5">
-                      <div className="w-9 h-9 rounded-full bg-[#8ec5ff] text-white font-bold flex items-center justify-center text-xs shrink-0 overflow-hidden shadow-xs">
+                      <div className="w-9 h-9 rounded-full bg-[#4F2D1C] text-white font-bold flex items-center justify-center text-xs shrink-0 overflow-hidden shadow-xs">
                         {currentUser.avatar ? (
                           <img src={currentUser.avatar} alt={currentUser.fullName} className="w-full h-full object-cover" />
                         ) : (

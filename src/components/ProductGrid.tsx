@@ -94,7 +94,7 @@ export default function ProductGrid() {
                 }}
                 className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-semibold shrink-0 transition-all duration-200 cursor-pointer ${
                   isActive
-                    ? "bg-[#8ec5ff] text-white shadow-md scale-[1.02]"
+                    ? "bg-[#4F2D1C] text-white shadow-md scale-[1.02]"
                     : "bg-white text-[#4F2D1C] hover:bg-[#FAF6F0] shadow-2xs border border-[#4F2D1C]/15 active:scale-[0.98]"
                 }`}
               >
@@ -186,7 +186,7 @@ export default function ProductGrid() {
             onClick={() => {
               setSelectedCategory(null);
             }}
-            className="px-5 py-2.5 rounded-full bg-[#8ec5ff] text-white text-xs font-bold hover:bg-[#8ec5ff] transition cursor-pointer shadow-[0_4px_12px_rgba(79,45,28,0.20)] active:scale-[0.98]"
+            className="px-5 py-2.5 rounded-full bg-[#4F2D1C] text-white text-xs font-bold hover:bg-[#4F2D1C] transition cursor-pointer shadow-[0_4px_12px_rgba(79,45,28,0.20)] active:scale-[0.98]"
           >
             Show All Equipment
           </button>

@@ -1426,7 +1426,7 @@ export default function AdminPage() {
       {notification && (
         <div
           className={`fixed bottom-6 right-6 z-50 flex items-center gap-3 px-5 py-3.5 rounded-2xl shadow-2xl text-xs font-semibold text-white animate-in slide-in-from-bottom-5 duration-200 ${
-            notification.type === "success" ? "bg-[#8ec5ff]" : "bg-red-600"
+            notification.type === "success" ? "bg-[#4F2D1C]" : "bg-red-600"
           }`}
         >
           {notification.type === "success" ? (
@@ -1450,7 +1450,7 @@ export default function AdminPage() {
           LEFT FLOATING CAPSULE SIDEBAR
       ═══════════════════════════════════════════════════════════════ */}
       <aside
-        className={`fixed inset-y-0 left-0 z-50 md:relative md:inset-auto md:h-full flex flex-col justify-between bg-[#8ec5ff] text-white border-r md:border border-white/10 md:rounded-3xl shadow-2xl transition-all duration-300 ease-in-out shrink-0 overflow-hidden overflow-x-hidden ${
+        className={`fixed inset-y-0 left-0 z-50 md:relative md:inset-auto md:h-full flex flex-col justify-between bg-[#4F2D1C] text-white border-r md:border border-white/10 md:rounded-3xl shadow-2xl transition-all duration-300 ease-in-out shrink-0 overflow-hidden overflow-x-hidden ${
           isMobileSidebarOpen
             ? "translate-x-0 w-64 rounded-none p-3.5"
             : "-translate-x-full md:translate-x-0 " + (isSidebarCollapsed ? "w-16 p-2" : "w-56 lg:w-60 p-3")
@@ -1725,7 +1725,7 @@ export default function AdminPage() {
                   }
                 }}
                 aria-label="Search admin portal"
-                className="w-9 h-9 rounded-full bg-[#2D1C14]/80 hover:bg-[#8ec5ff] border border-white/10 flex items-center justify-center text-[#FFFFFF] active:scale-95 transition-transform cursor-pointer shadow-xs"
+                className="w-9 h-9 rounded-full bg-[#2D1C14]/80 hover:bg-[#4F2D1C] border border-white/10 flex items-center justify-center text-[#FFFFFF] active:scale-95 transition-transform cursor-pointer shadow-xs"
               >
                 {isMobileSearchOpen ? (
                   <X className="w-4 h-4 stroke-[2.2]" />
@@ -1741,7 +1741,7 @@ export default function AdminPage() {
                   onClick={() => setIsProfileDropdownOpen((prev) => !prev)}
                   className="h-9 pl-1 pr-2 rounded-full bg-[#2D1C14]/90 border border-white/15 flex items-center gap-1.5 active:scale-95 transition-transform cursor-pointer"
                 >
-                  <span className="w-7 h-7 rounded-full bg-[#8ec5ff] border border-white/20 flex items-center justify-center text-[11px] font-bold text-[#FFFFFF] overflow-hidden">
+                  <span className="w-7 h-7 rounded-full bg-[#4F2D1C] border border-white/20 flex items-center justify-center text-[11px] font-bold text-[#FFFFFF] overflow-hidden">
                     {currentUser.avatar ? (
                       <img
                         src={currentUser.avatar}
@@ -1761,7 +1761,7 @@ export default function AdminPage() {
                 {isProfileDropdownOpen && (
                   <div className="absolute right-0 mt-2 w-60 rounded-2xl bg-white border border-[#4F2D1C]/10 shadow-[0_12px_36px_rgba(45,28,20,0.2)] p-2 z-[60] animate-in fade-in slide-in-from-top-2 duration-150">
                     <div className="px-3 py-2 bg-[#FAF6F0] rounded-xl mb-1.5 border border-[#4F2D1C]/5 flex items-center gap-2">
-                      <div className="w-8 h-8 rounded-full bg-[#8ec5ff] text-[#FAF6F0] shrink-0 flex items-center justify-center text-xs font-bold overflow-hidden">
+                      <div className="w-8 h-8 rounded-full bg-[#4F2D1C] text-[#FAF6F0] shrink-0 flex items-center justify-center text-xs font-bold overflow-hidden">
                         {currentUser.avatar ? (
                           <img
                             src={currentUser.avatar}
@@ -1826,7 +1826,7 @@ export default function AdminPage() {
                   setIsSearchOpen(true);
                 }}
                 placeholder="Search products, orders, categories..."
-                className="w-full h-10 pl-10 pr-9 rounded-full bg-[#8ec5ff] border border-white/15 text-xs text-[#FFFFFF] placeholder:text-white/50 focus:outline-none focus:border-white/40 shadow-inner"
+                className="w-full h-10 pl-10 pr-9 rounded-full bg-[#4F2D1C] border border-white/15 text-xs text-[#FFFFFF] placeholder:text-white/50 focus:outline-none focus:border-white/40 shadow-inner"
               />
             {globalSearchQuery && (
               <button
@@ -1946,7 +1946,7 @@ export default function AdminPage() {
 
           {/* Center: Global Search Input with Live Results Popover */}
           <div className="relative flex-1 max-w-xs sm:max-w-md mx-2" ref={searchContainerRef}>
-            <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#8ec5ff] border border-white/15 focus-within:border-white/35 focus-within:ring-2 focus-within:ring-white/20 text-xs text-white w-full transition shadow-[inset_1px_1px_3px_rgba(0,0,0,0.3)]">
+            <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#4F2D1C] border border-white/15 focus-within:border-white/35 focus-within:ring-2 focus-within:ring-white/20 text-xs text-white w-full transition shadow-[inset_1px_1px_3px_rgba(0,0,0,0.3)]">
               <Search className="w-3.5 h-3.5 text-white/80 shrink-0" />
               <input
                 type="text"
@@ -2229,12 +2229,12 @@ export default function AdminPage() {
               <button
                 type="button"
                 onClick={() => setIsProfileDropdownOpen((prev) => !prev)}
-                className="flex items-center gap-2 sm:gap-2.5 p-1 sm:px-2.5 sm:py-1.5 rounded-full bg-[#8ec5ff] hover:bg-[#20130d] border border-white/15 transition cursor-pointer select-none group shadow-xs"
+                className="flex items-center gap-2 sm:gap-2.5 p-1 sm:px-2.5 sm:py-1.5 rounded-full bg-[#4F2D1C] hover:bg-[#20130d] border border-white/15 transition cursor-pointer select-none group shadow-xs"
                 aria-expanded={isProfileDropdownOpen}
                 aria-haspopup="true"
                 title="Admin Account & Settings"
               >
-                <div className="w-8 h-8 rounded-full bg-[#8ec5ff] text-white flex items-center justify-center text-xs font-bold shadow-xs ring-2 ring-white/20 transition overflow-hidden">
+                <div className="w-8 h-8 rounded-full bg-[#4F2D1C] text-white flex items-center justify-center text-xs font-bold shadow-xs ring-2 ring-white/20 transition overflow-hidden">
                   {currentUser.avatar ? (
                     <img
                       src={currentUser.avatar}
@@ -2267,7 +2267,7 @@ export default function AdminPage() {
                 <div className="absolute right-0 mt-2 w-64 rounded-2xl bg-white border border-[#4F2D1C]/10 shadow-[0_12px_36px_rgba(45,28,20,0.2)] p-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
                   {/* User Profile Header */}
                   <div className="px-3 py-2.5 bg-[#FAF6F0] rounded-xl mb-1.5 border border-[#4F2D1C]/5 flex items-center gap-2.5">
-                    <div className="w-10 h-10 rounded-full bg-[#8ec5ff] text-[#FAF6F0] shrink-0 flex items-center justify-center text-xs font-bold overflow-hidden border border-[#4F2D1C]/10">
+                    <div className="w-10 h-10 rounded-full bg-[#4F2D1C] text-[#FAF6F0] shrink-0 flex items-center justify-center text-xs font-bold overflow-hidden border border-[#4F2D1C]/10">
                       {currentUser.avatar ? (
                         <img
                           src={currentUser.avatar}
@@ -2287,7 +2287,7 @@ export default function AdminPage() {
                       <p className="text-[11px] text-[#4F2D1C]/60 truncate font-mono">
                         {currentUser.email}
                       </p>
-                      <div className="mt-1 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#8ec5ff] text-[#FAF6F0] text-[9px] font-bold uppercase tracking-wider">
+                      <div className="mt-1 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#4F2D1C] text-[#FAF6F0] text-[9px] font-bold uppercase tracking-wider">
                         <ShieldCheck className="w-2.5 h-2.5 text-white" />
                         <span>Administrator</span>
                       </div>
@@ -2304,7 +2304,7 @@ export default function AdminPage() {
                       }}
                       className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-bold transition text-left cursor-pointer ${
                         activeTab === "profile"
-                          ? "bg-[#8ec5ff] text-[#FAF6F0]"
+                          ? "bg-[#4F2D1C] text-[#FAF6F0]"
                           : "text-[#4F2D1C] hover:bg-[#FAF6F0]"
                       }`}
                     >
@@ -2344,7 +2344,7 @@ export default function AdminPage() {
                   setIsWelcomeSaved(true);
                   setTimeout(() => setIsWelcomeSaved(false), 1800);
                 }}
-                className="w-full h-9 px-3 rounded-xl bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] text-xs font-bold shadow-xs active:scale-[0.98] flex items-center justify-center gap-1.5 transition-all cursor-pointer disabled:opacity-50"
+                className="w-full h-9 px-3 rounded-xl bg-[#4F2D1C] hover:bg-[#4F2D1C] text-[#FFFFFF] text-xs font-bold shadow-xs active:scale-[0.98] flex items-center justify-center gap-1.5 transition-all cursor-pointer disabled:opacity-50"
               >
                 {isWelcomeSaved ? (
                   <>
@@ -2377,7 +2377,7 @@ export default function AdminPage() {
                     <p className="text-[10px] font-bold uppercase tracking-wider text-[#4F2D1C]/70 leading-tight whitespace-pre-line">
                       TOTAL ORDERS{"\n"}SUBMITTED
                     </p>
-                    <div className="w-9 h-9 rounded-xl bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm">
+                    <div className="w-9 h-9 rounded-xl bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm">
                       <ClipboardList className="w-4 h-4 stroke-[2]" />
                     </div>
                   </div>
@@ -2399,7 +2399,7 @@ export default function AdminPage() {
                     <p className="text-[10px] font-bold uppercase tracking-wider text-[#4F2D1C]/70 leading-tight whitespace-pre-line">
                       TOTAL ORDER{"\n"}VALUE
                     </p>
-                    <div className="w-9 h-9 rounded-xl bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm">
+                    <div className="w-9 h-9 rounded-xl bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm">
                       <Banknote className="w-4 h-4 stroke-[2]" />
                     </div>
                   </div>
@@ -2424,7 +2424,7 @@ export default function AdminPage() {
                     <p className="text-[10px] font-bold uppercase tracking-wider text-[#4F2D1C]/70 leading-tight whitespace-pre-line">
                       CATALOG{"\n"}PRODUCTS
                     </p>
-                    <div className="w-9 h-9 rounded-xl bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm">
+                    <div className="w-9 h-9 rounded-xl bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm">
                       <Box className="w-4 h-4 stroke-[2]" />
                     </div>
                   </div>
@@ -2446,7 +2446,7 @@ export default function AdminPage() {
                     <p className="text-[10px] font-bold uppercase tracking-wider text-[#4F2D1C]/70 leading-tight whitespace-pre-line">
                       SELL{"\n"}CATEGORIES
                     </p>
-                    <div className="w-9 h-9 rounded-xl bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm">
+                    <div className="w-9 h-9 rounded-xl bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm">
                       <Layers className="w-4 h-4 stroke-[2]" />
                     </div>
                   </div>
@@ -2581,7 +2581,7 @@ export default function AdminPage() {
                                 setActiveTab("orders");
                                 setOrderSearch(ord.orderNumber);
                               }}
-                              className="px-4 py-2 rounded-xl bg-[#FAF6F0] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] text-xs font-extrabold border border-[#4F2D1C]/15 shadow-[0_4px_10px_-2px_rgba(79,45,28,0.12),inset_0_2px_3px_rgba(255,255,255,1),inset_0_-2px_4px_rgba(79,45,28,0.08)] active:scale-[0.98] transition-all cursor-pointer"
+                              className="px-4 py-2 rounded-xl bg-[#FAF6F0] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] text-xs font-extrabold border border-[#4F2D1C]/15 shadow-[0_4px_10px_-2px_rgba(79,45,28,0.12),inset_0_2px_3px_rgba(255,255,255,1),inset_0_-2px_4px_rgba(79,45,28,0.08)] active:scale-[0.98] transition-all cursor-pointer"
                             >
                               Manage
                             </button>
@@ -2609,7 +2609,7 @@ export default function AdminPage() {
                         {metrics.ordersCount}
                       </h3>
                     </div>
-                    <div className="w-12 h-12 rounded-xl bg-[#8ec5ff] flex items-center justify-center text-white shadow-inner shrink-0 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:shadow-md">
+                    <div className="w-12 h-12 rounded-xl bg-[#4F2D1C] flex items-center justify-center text-white shadow-inner shrink-0 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:shadow-md">
                       <ClipboardList className="w-6 h-6 stroke-[2] transition-transform duration-300 group-hover:rotate-3" />
                     </div>
                   </div>
@@ -2634,7 +2634,7 @@ export default function AdminPage() {
                         </span>
                       </h3>
                     </div>
-                    <div className="w-12 h-12 rounded-xl bg-[#8ec5ff] flex items-center justify-center text-white shadow-inner shrink-0 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:shadow-md">
+                    <div className="w-12 h-12 rounded-xl bg-[#4F2D1C] flex items-center justify-center text-white shadow-inner shrink-0 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:shadow-md">
                       <Banknote className="w-6 h-6 stroke-[2] transition-transform duration-300 group-hover:rotate-3" />
                     </div>
                   </div>
@@ -2656,7 +2656,7 @@ export default function AdminPage() {
                         {metrics.productsCount}
                       </h3>
                     </div>
-                    <div className="w-12 h-12 rounded-xl bg-[#8ec5ff] flex items-center justify-center text-white shadow-inner shrink-0 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:shadow-md">
+                    <div className="w-12 h-12 rounded-xl bg-[#4F2D1C] flex items-center justify-center text-white shadow-inner shrink-0 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:shadow-md">
                       <Package className="w-6 h-6 stroke-[2] transition-transform duration-300 group-hover:rotate-3" />
                     </div>
                   </div>
@@ -2678,7 +2678,7 @@ export default function AdminPage() {
                         {metrics.categoriesCount}
                       </h3>
                     </div>
-                    <div className="w-12 h-12 rounded-xl bg-[#8ec5ff] flex items-center justify-center text-white shadow-inner shrink-0 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:shadow-md">
+                    <div className="w-12 h-12 rounded-xl bg-[#4F2D1C] flex items-center justify-center text-white shadow-inner shrink-0 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:shadow-md">
                       <Layers className="w-6 h-6 stroke-[2] transition-transform duration-300 group-hover:rotate-3" />
                     </div>
                   </div>
@@ -2802,7 +2802,7 @@ export default function AdminPage() {
                   onClick={() => setCatalogSubView("categories")}
                   className={`py-2 px-3 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
                     catalogSubView === "categories"
-                      ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-sm"
+                      ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-sm"
                       : "text-[#4F2D1C] hover:bg-[#4F2D1C]/5"
                   }`}
                 >
@@ -2814,7 +2814,7 @@ export default function AdminPage() {
                   onClick={() => setCatalogSubView("products")}
                   className={`py-2 px-3 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
                     catalogSubView === "products"
-                      ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-sm"
+                      ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-sm"
                       : "text-[#4F2D1C] hover:bg-[#4F2D1C]/5"
                   }`}
                 >
@@ -2953,7 +2953,7 @@ export default function AdminPage() {
                               onClick={() => setProductStockFilter(status)}
                               className={`py-1.5 px-1 rounded-lg text-[11px] font-extrabold text-center transition-all cursor-pointer ${
                                 productStockFilter === status
-                                  ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-2xs"
+                                  ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-2xs"
                                   : "text-[#4F2D1C]/75 hover:text-[#4F2D1C]"
                               }`}
                             >
@@ -3060,7 +3060,7 @@ export default function AdminPage() {
                     <button
                       type="button"
                       onClick={handleOpenAddProduct}
-                      className="flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition-all duration-200 hover:-translate-y-0.5 shadow-[0_4px_12px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] hover:shadow-[0_8px_20px_rgba(79,45,28,0.32)] active:scale-[0.98] cursor-pointer"
+                      className="flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#4F2D1C] hover:bg-[#4F2D1C] text-white text-xs font-bold transition-all duration-200 hover:-translate-y-0.5 shadow-[0_4px_12px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] hover:shadow-[0_8px_20px_rgba(79,45,28,0.32)] active:scale-[0.98] cursor-pointer"
                     >
                       <Plus className="w-3.5 h-3.5 text-white" />
                       <span>Add New Product</span>
@@ -3076,7 +3076,7 @@ export default function AdminPage() {
                 onClick={() => setCatalogSubView("categories")}
                 className={`py-2.5 sm:py-2 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-bold transition-all text-center truncate cursor-pointer ${
                   catalogSubView === "categories"
-                    ? "bg-[#8ec5ff] text-white shadow-sm"
+                    ? "bg-[#4F2D1C] text-white shadow-sm"
                     : "text-[#4F2D1C] hover:bg-black/5"
                 }`}
               >
@@ -3087,7 +3087,7 @@ export default function AdminPage() {
                 onClick={() => setCatalogSubView("products")}
                 className={`py-2.5 sm:py-2 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-bold transition-all text-center truncate cursor-pointer ${
                   catalogSubView === "products"
-                    ? "bg-[#8ec5ff] text-white shadow-sm"
+                    ? "bg-[#4F2D1C] text-white shadow-sm"
                     : "text-[#4F2D1C] hover:bg-black/5"
                 }`}
               >
@@ -3138,7 +3138,7 @@ export default function AdminPage() {
                       onClick={() => setProductStockFilter(filterOption)}
                       className={`px-2.5 sm:px-3.5 py-1.5 rounded-lg sm:rounded-xl transition-all cursor-pointer ${
                         productStockFilter === filterOption
-                          ? "bg-[#8ec5ff] text-white shadow-xs"
+                          ? "bg-[#4F2D1C] text-white shadow-xs"
                           : "text-[#4F2D1C] hover:bg-black/5"
                       }`}
                     >
@@ -3586,7 +3586,7 @@ export default function AdminPage() {
                 <form id="profile-info-form" onSubmit={handleSaveProfile} className="space-y-3.5 text-xs">
                   {/* Admin Avatar Picture Upload */}
                   <div className="p-3.5 rounded-2xl bg-[#FAF6F0] border border-[#4F2D1C]/10 flex flex-col sm:flex-row items-center gap-4">
-                    <div className="relative w-16 h-16 rounded-full bg-[#8ec5ff] text-[#FAF6F0] flex items-center justify-center font-bold text-lg overflow-hidden shrink-0 shadow-md ring-2 ring-[#4F2D1C]/20">
+                    <div className="relative w-16 h-16 rounded-full bg-[#4F2D1C] text-[#FAF6F0] flex items-center justify-center font-bold text-lg overflow-hidden shrink-0 shadow-md ring-2 ring-[#4F2D1C]/20">
                       {profileForm.avatar ? (
                         <img
                           src={profileForm.avatar}
@@ -3620,7 +3620,7 @@ export default function AdminPage() {
                       </p>
 
                       <div className="mt-2 flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                        <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#8ec5ff] hover:bg-[#1a100b] text-[#FAF6F0] text-[11px] font-bold cursor-pointer transition shadow-xs">
+                        <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#4F2D1C] hover:bg-[#1a100b] text-[#FAF6F0] text-[11px] font-bold cursor-pointer transition shadow-xs">
                           <Camera className="w-3.5 h-3.5 text-[#FAF6F0]" />
                           <span>
                             {uploadingImage === "avatar"
@@ -3697,7 +3697,7 @@ export default function AdminPage() {
                     type="submit"
                     form="profile-info-form"
                     disabled={actionLoading}
-                    className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#8ec5ff] hover:bg-[#1a100b] text-[#FAF6F0] font-bold text-xs transition shadow-sm cursor-pointer flex items-center justify-center gap-2"
+                    className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#4F2D1C] hover:bg-[#1a100b] text-[#FAF6F0] font-bold text-xs transition shadow-sm cursor-pointer flex items-center justify-center gap-2"
                   >
                     <Save className="w-3.5 h-3.5 text-[#FAF6F0]" />
                     <span>{actionLoading ? "Saving..." : "Save Profile Changes"}</span>
@@ -3735,7 +3735,7 @@ export default function AdminPage() {
                       <p className="font-bold text-[#4F2D1C] text-xs">Official Storefront Logo</p>
 
                       <div className="mt-2 flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                        <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#8ec5ff] hover:bg-[#1a100b] text-[#FAF6F0] text-[11px] font-bold cursor-pointer transition shadow-xs">
+                        <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#4F2D1C] hover:bg-[#1a100b] text-[#FAF6F0] text-[11px] font-bold cursor-pointer transition shadow-xs">
                           <UploadCloud className="w-3.5 h-3.5 text-[#FAF6F0]" />
                           <span>
                             {uploadingImage === "logo" ? "Uploading to Cloud..." : "Change Logo"}
@@ -3824,7 +3824,7 @@ export default function AdminPage() {
                       <button
                         type="submit"
                         disabled={actionLoading}
-                        className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#8ec5ff] hover:bg-[#1a100b] text-[#FAF6F0] font-bold text-xs transition shadow-sm cursor-pointer flex items-center justify-center gap-2"
+                        className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#4F2D1C] hover:bg-[#1a100b] text-[#FAF6F0] font-bold text-xs transition shadow-sm cursor-pointer flex items-center justify-center gap-2"
                       >
                         <Lock className="w-3.5 h-3.5 text-[#FAF6F0]" />
                         <span>{actionLoading ? "Updating..." : "Update Password"}</span>
@@ -4091,7 +4091,7 @@ export default function AdminPage() {
                               onClick={() => setActivePillarIndex(idx)}
                               className={`py-1.5 rounded-lg text-[11px] font-extrabold transition-all cursor-pointer ${
                                 activePillarIndex === idx
-                                  ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-xs"
+                                  ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-xs"
                                   : "text-[#4F2D1C]/70 hover:text-[#4F2D1C]"
                               }`}
                             >
@@ -4234,7 +4234,7 @@ export default function AdminPage() {
                             onClick={() => setActiveStepIndex(idx)}
                             className={`py-1.5 rounded-lg text-[11px] font-extrabold transition-all cursor-pointer ${
                               activeStepIndex === idx
-                                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-xs"
+                                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-xs"
                                 : "text-[#4F2D1C]/70 hover:text-[#4F2D1C]"
                             }`}
                           >
@@ -4576,7 +4576,7 @@ export default function AdminPage() {
                       type="submit"
                       form="welcome-cms-form"
                       disabled={actionLoading}
-                      className="inline-flex items-center gap-2 px-4.5 py-2 rounded-xl bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition-all duration-200 hover:-translate-y-0.5 shadow-[0_4px_12px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] hover:shadow-[0_8px_20px_rgba(79,45,28,0.32)] active:scale-[0.98] cursor-pointer disabled:opacity-50 select-none"
+                      className="inline-flex items-center gap-2 px-4.5 py-2 rounded-xl bg-[#4F2D1C] hover:bg-[#4F2D1C] text-white text-xs font-bold transition-all duration-200 hover:-translate-y-0.5 shadow-[0_4px_12px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] hover:shadow-[0_8px_20px_rgba(79,45,28,0.32)] active:scale-[0.98] cursor-pointer disabled:opacity-50 select-none"
                       title="Save All Changes"
                     >
                       <Save className="w-3.5 h-3.5 text-white" />
@@ -5268,7 +5268,7 @@ export default function AdminPage() {
           type="button"
           onClick={catalogSubView === "categories" ? handleOpenAddCategory : handleOpenAddProduct}
           aria-label={catalogSubView === "categories" ? "New Category" : "Add Product"}
-          className="md:hidden fixed bottom-22 right-4 z-40 px-4 py-3 rounded-full text-xs font-bold flex items-center gap-1.5 bg-[#8ec5ff] text-white shadow-xl border border-[#2D1C14] shadow-[0_8px_20px_-3px_rgba(79,45,28,0.28),0_3px_6px_-1px_rgba(79,45,28,0.16)] active:scale-95 transition-all cursor-pointer"
+          className="md:hidden fixed bottom-22 right-4 z-40 px-4 py-3 rounded-full text-xs font-bold flex items-center gap-1.5 bg-[#4F2D1C] text-white shadow-xl border border-[#2D1C14] shadow-[0_8px_20px_-3px_rgba(79,45,28,0.28),0_3px_6px_-1px_rgba(79,45,28,0.16)] active:scale-95 transition-all cursor-pointer"
         >
           <Plus className="w-4 h-4 text-white stroke-[2.5]" />
           <span>{catalogSubView === "categories" ? "New Category" : "Add Product"}</span>
@@ -5287,7 +5287,7 @@ export default function AdminPage() {
             }}
             className={`flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeTab === "overview"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >
@@ -5306,7 +5306,7 @@ export default function AdminPage() {
             }}
             className={`flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeTab === "welcome_cms"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >
@@ -5326,7 +5326,7 @@ export default function AdminPage() {
             }}
             className={`relative flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeTab === "products" || activeTab === "categories"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >
@@ -5352,7 +5352,7 @@ export default function AdminPage() {
             }}
             className={`relative flex flex-col items-center justify-center py-2 px-1 rounded-full transition-all cursor-pointer ${
               activeTab === "orders"
-                ? "bg-[#8ec5ff] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
+                ? "bg-[#4F2D1C] text-[#FFFFFF] shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.45)] ring-1 ring-white/15"
                 : "text-white/75 hover:text-[#FFFFFF]"
             }`}
           >
@@ -5523,7 +5523,7 @@ export default function AdminPage() {
                       type="button"
                       onClick={() => productFileInputRef.current?.click()}
                       disabled={uploadingImage === "product"}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#8ec5ff] hover:bg-[#1a100b] text-[#FAF6F0] text-[11px] font-bold cursor-pointer transition shadow-xs disabled:opacity-50"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#4F2D1C] hover:bg-[#1a100b] text-[#FAF6F0] text-[11px] font-bold cursor-pointer transition shadow-xs disabled:opacity-50"
                     >
                       <UploadCloud className="w-3.5 h-3.5 text-[#FAF6F0]" />
                       <span>{uploadingImage === "product" ? "Uploading to Cloud..." : "Upload from Device"}</span>
@@ -5634,7 +5634,7 @@ export default function AdminPage() {
                 <button
                   type="submit"
                   disabled={actionLoading || uploadingImage === "product"}
-                  className="px-5 py-2.5 rounded-xl bg-[#8ec5ff] hover:bg-[#1a100b] text-[#FAF6F0] font-bold text-xs transition shadow-sm cursor-pointer disabled:opacity-50"
+                  className="px-5 py-2.5 rounded-xl bg-[#4F2D1C] hover:bg-[#1a100b] text-[#FAF6F0] font-bold text-xs transition shadow-sm cursor-pointer disabled:opacity-50"
                 >
                   {actionLoading ? "Saving..." : uploadingImage === "product" ? "Uploading Image..." : editingProduct ? "Save Changes" : "Create Product"}
                 </button>
@@ -5692,7 +5692,7 @@ export default function AdminPage() {
                   <label className="block font-bold text-[#4F2D1C]">
                     Department Cover Image (Cloudinary or URL)
                   </label>
-                  <label className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#8ec5ff] hover:bg-[#1a100b] text-[#FAF6F0] text-[11px] font-bold cursor-pointer transition shadow-xs">
+                  <label className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#4F2D1C] hover:bg-[#1a100b] text-[#FAF6F0] text-[11px] font-bold cursor-pointer transition shadow-xs">
                     <UploadCloud className="w-3 h-3 text-[#FAF6F0]" />
                     <span>{uploadingImage === "category" ? "Uploading to Cloud..." : "Upload from Device"}</span>
                     <input
@@ -5733,7 +5733,7 @@ export default function AdminPage() {
                 <button
                   type="submit"
                   disabled={actionLoading}
-                  className="px-5 py-2.5 rounded-xl bg-[#8ec5ff] hover:bg-[#1a100b] text-[#FAF6F0] font-bold text-xs transition shadow-sm cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl bg-[#4F2D1C] hover:bg-[#1a100b] text-[#FAF6F0] font-bold text-xs transition shadow-sm cursor-pointer"
                 >
                   {actionLoading ? "Saving..." : editingCategory ? "Save Changes" : "Create Category"}
                 </button>
@@ -5806,7 +5806,7 @@ export default function AdminPage() {
                 }}
                 className={`px-5 py-2.5 rounded-xl font-bold text-xs transition shadow-sm cursor-pointer active:scale-[0.98] text-white ${
                   confirmDialog.type === "warning"
-                    ? "bg-[#8ec5ff] hover:bg-[#8ec5ff]"
+                    ? "bg-[#4F2D1C] hover:bg-[#4F2D1C]"
                     : "bg-red-600 hover:bg-red-700"
                 }`}
               >

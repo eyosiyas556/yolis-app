@@ -51,7 +51,7 @@ export default function CartDrawer() {
         <div className="relative z-10 w-full max-w-sm rounded-2xl bg-[#FFFFFF] p-6 text-[#4F2D1C] shadow-2xl border border-[#4F2D1C]/15 text-center space-y-4 animate-in zoom-in-95 duration-200">
           <div className="flex items-center justify-between border-b border-[#4F2D1C]/10 pb-3">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-xs">
+              <div className="w-8 h-8 rounded-lg bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-xs">
                 <ShoppingCart className="w-4 h-4 stroke-[2.2]" />
               </div>
               <h3 className="font-serif text-base font-extrabold text-[#4F2D1C]">Salon Cart</h3>
@@ -59,7 +59,7 @@ export default function CartDrawer() {
             <button
               type="button"
               onClick={() => setIsCartOpen(false)}
-              className="w-7 h-7 rounded-full bg-[#FAF6F0] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] flex items-center justify-center transition-colors cursor-pointer"
+              className="w-7 h-7 rounded-full bg-[#FAF6F0] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] flex items-center justify-center transition-colors cursor-pointer"
               aria-label="Close Cart"
             >
               <X className="w-4 h-4 stroke-[2.2]" />
@@ -77,7 +77,7 @@ export default function CartDrawer() {
           <button
             type="button"
             onClick={() => setIsCartOpen(false)}
-            className="w-full py-2.5 px-4 rounded-xl bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] font-bold text-xs tracking-wide transition-all shadow-md active:scale-98 cursor-pointer"
+            className="w-full py-2.5 px-4 rounded-xl bg-[#4F2D1C] hover:bg-[#4F2D1C] text-[#FFFFFF] font-bold text-xs tracking-wide transition-all shadow-md active:scale-98 cursor-pointer"
           >
             Browse Salon Equipment
           </button>
@@ -108,7 +108,7 @@ export default function CartDrawer() {
           {/* Minimized Mobile Header Bar */}
           <header className="px-4 py-2.5 border-b border-[#4F2D1C]/12 flex items-center justify-between gap-2 shrink-0">
             <div className="flex items-center gap-2 min-w-0">
-              <div className="w-7 h-7 rounded-lg bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-xs">
+              <div className="w-7 h-7 rounded-lg bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-xs">
                 <ShoppingCart className="w-3.5 h-3.5 stroke-[2.2]" />
               </div>
 
@@ -139,7 +139,7 @@ export default function CartDrawer() {
                 type="button"
                 onClick={() => setIsCartOpen(false)}
                 aria-label="Close Cart"
-                className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer"
+                className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer"
               >
                 <X className="w-4 h-4 stroke-[2.2]" />
               </button>
@@ -214,7 +214,7 @@ export default function CartDrawer() {
                             type="button"
                             onClick={() => updateQuantity(product.id, quantity + 1)}
                             aria-label="Increase quantity"
-                            className="w-6 h-6 rounded-full bg-[#8ec5ff] text-[#FFFFFF] active:scale-90 flex items-center justify-center shadow-2xs transition-transform cursor-pointer"
+                            className="w-6 h-6 rounded-full bg-[#4F2D1C] text-[#FFFFFF] active:scale-90 flex items-center justify-center shadow-2xs transition-transform cursor-pointer"
                           >
                             <Plus className="w-2.5 h-2.5 stroke-[2.5]" />
                           </button>
@@ -242,7 +242,7 @@ export default function CartDrawer() {
                 <button
                   type="button"
                   onClick={() => setIsCartOpen(false)}
-                  className="px-4 py-2 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition shadow-xs active:scale-95 inline-flex items-center gap-1.5 cursor-pointer"
+                  className="px-4 py-2 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-white text-xs font-bold transition shadow-xs active:scale-95 inline-flex items-center gap-1.5 cursor-pointer"
                 >
                   <span>Browse Equipment</span>
                   <ArrowRight className="w-3.5 h-3.5 stroke-[2.2]" />
@@ -269,7 +269,7 @@ export default function CartDrawer() {
                   setIsCartOpen(false);
                   setIsCheckoutOpen(true);
                 }}
-                className="w-full h-11 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] text-xs sm:text-sm font-extrabold shadow-[0_6px_16px_-3px_rgba(79,45,28,0.35),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.99] flex items-center justify-center gap-2 transition-all cursor-pointer"
+                className="w-full h-11 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-[#FFFFFF] text-xs sm:text-sm font-extrabold shadow-[0_6px_16px_-3px_rgba(79,45,28,0.35),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.99] flex items-center justify-center gap-2 transition-all cursor-pointer"
               >
                 <span>Proceed to Submit Order</span>
                 <ArrowRight className="w-4 h-4 stroke-[2.5] text-[#FFFFFF]" />
@@ -289,7 +289,7 @@ export default function CartDrawer() {
           {/* Minimized Desktop Drawer Header */}
           <header className="bg-[#FAF6F0]/95 backdrop-blur-md px-5 py-3 border-b border-[#4F2D1C]/12 flex items-center justify-between gap-3 shrink-0">
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="w-8 h-8 rounded-lg bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-xs">
+              <div className="w-8 h-8 rounded-lg bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-xs">
                 <ShoppingCart className="w-4 h-4 stroke-[2]" />
               </div>
 
@@ -321,7 +321,7 @@ export default function CartDrawer() {
                 onClick={() => setIsCartOpen(false)}
                 title="Close (Esc)"
                 aria-label="Close Cart"
-                className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer"
+                className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer"
               >
                 <X className="w-4 h-4 stroke-[2.2]" />
               </button>
@@ -405,7 +405,7 @@ export default function CartDrawer() {
                             type="button"
                             onClick={() => updateQuantity(product.id, quantity + 1)}
                             aria-label="Increase quantity"
-                            className="w-6 h-6 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] active:scale-90 flex items-center justify-center shadow-2xs transition-all cursor-pointer"
+                            className="w-6 h-6 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-[#FFFFFF] active:scale-90 flex items-center justify-center shadow-2xs transition-all cursor-pointer"
                           >
                             <Plus className="w-2.5 h-2.5 stroke-[2.5]" />
                           </button>
@@ -433,7 +433,7 @@ export default function CartDrawer() {
                 <button
                   type="button"
                   onClick={() => setIsCartOpen(false)}
-                  className="px-5 py-2 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition shadow-xs active:scale-95 inline-flex items-center gap-1.5 cursor-pointer"
+                  className="px-5 py-2 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-white text-xs font-bold transition shadow-xs active:scale-95 inline-flex items-center gap-1.5 cursor-pointer"
                 >
                   <span>Browse Equipment</span>
                   <ArrowRight className="w-3.5 h-3.5 stroke-[2.2]" />
@@ -461,7 +461,7 @@ export default function CartDrawer() {
                   setIsCartOpen(false);
                   setIsCheckoutOpen(true);
                 }}
-                className="w-full h-11 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] text-xs sm:text-sm font-extrabold shadow-[0_6px_16px_-3px_rgba(79,45,28,0.30),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.99] flex items-center justify-center gap-2 transition-all cursor-pointer"
+                className="w-full h-11 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-[#FFFFFF] text-xs sm:text-sm font-extrabold shadow-[0_6px_16px_-3px_rgba(79,45,28,0.30),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.99] flex items-center justify-center gap-2 transition-all cursor-pointer"
               >
                 <span>Proceed to Submit Order</span>
                 <ArrowRight className="w-4 h-4 stroke-[2.5] text-[#FFFFFF]" />
