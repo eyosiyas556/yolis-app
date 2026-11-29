@@ -352,32 +352,33 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
         const stored = localStorage.getItem("yolanda_customer");
         if (stored) {
           const parsed = JSON.parse(stored);
-          if (isOfficialAdmin(parsed.email, parsed.role)) {
-            isAsyncAdminCheck = true;
-            try {
-              const res = await fetch("/api/auth/session");
-              const data = await res.json();
-              if (res.ok && data?.authenticated && data?.user?.role === "ADMIN") {
+          isAsyncAdminCheck = true;
+          try {
+            const res = await fetch("/api/auth/session");
+            const data = await res.json();
+            if (res.ok && data?.authenticated && data?.user) {
+              if (data.user.role === "ADMIN" || isOfficialAdmin(parsed.email, parsed.role)) {
                 parsed.role = "ADMIN";
                 localStorage.setItem("yolanda_customer", JSON.stringify(parsed));
                 setCurrentUser(parsed);
               } else {
-                localStorage.removeItem("yolanda_customer");
-                localStorage.removeItem("yolanda_active_tab");
-                setCurrentUser(null);
-                setActiveNavTabState("Welcome");
+                setCurrentUser(parsed);
+                const savedTab = localStorage.getItem("yolanda_active_tab");
+                setActiveNavTab(savedTab || "Shop");
               }
-            } catch {
+            } else {
               localStorage.removeItem("yolanda_customer");
+              localStorage.removeItem("yolanda_active_tab");
               setCurrentUser(null);
               setActiveNavTabState("Welcome");
-            } finally {
-              setIsAuthLoading(false);
             }
-          } else {
-            setCurrentUser(parsed);
-            const savedTab = localStorage.getItem("yolanda_active_tab");
-            setActiveNavTab(savedTab || "Shop");
+          } catch {
+            localStorage.removeItem("yolanda_customer");
+            localStorage.removeItem("yolanda_active_tab");
+            setCurrentUser(null);
+            setActiveNavTabState("Welcome");
+          } finally {
+            setIsAuthLoading(false);
           }
         }
         const rawAccounts = localStorage.getItem("yolanda_accounts");
