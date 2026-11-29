@@ -219,48 +219,10 @@ export default function AuthModal() {
         }
       }
 
-      // If backend API error, attempt local fallback login
-      const localRes = loginUser(loginIdentifier, loginPassword);
-      if (localRes.success) {
-        const isAdmin =
-          localRes.user?.role === "ADMIN" ||
-          localRes.user?.email.toLowerCase() === "yolandabeauty@gmail.com" ||
-          localRes.user?.email.toLowerCase() === "admin@yolandabeauty.com";
-
-        setIsAuthModalOpen(false);
-        resetFormState();
-        if (isAdmin) {
-          window.location.href = "/admin";
-          return;
-        } else {
-          setActiveNavTab("Shop");
-          return;
-        }
-      } else {
-        setErrorMsg(data?.error || localRes.error || "Invalid credentials. Please enter your valid Phone or Email and Password.");
-      }
+      setErrorMsg(data?.error || "Unable to sign in. Please check your credentials and try again.");
     } catch {
-      // Offline fallback login
-      const localRes = loginUser(loginIdentifier, loginPassword);
       setLoading(false);
-      if (localRes.success) {
-        const isAdmin =
-          localRes.user?.role === "ADMIN" ||
-          localRes.user?.email.toLowerCase() === "yolandabeauty@gmail.com" ||
-          localRes.user?.email.toLowerCase() === "admin@yolandabeauty.com";
-
-        setIsAuthModalOpen(false);
-        resetFormState();
-        if (isAdmin) {
-          window.location.href = "/admin";
-          return;
-        } else {
-          setActiveNavTab("Shop");
-          return;
-        }
-      } else {
-        setErrorMsg(localRes.error || "Invalid credentials. Please enter your valid Phone or Email and Password.");
-      }
+      setErrorMsg("Unable to connect to the server. Please check your connection and try again.");
     }
   };
 
@@ -323,51 +285,24 @@ export default function AuthModal() {
 
       if (res.ok && data?.user) {
         const userObj = {
+          id: data.user.id,
           fullName: data.user.fullName || regFullName,
           email: data.user.email || regEmail,
           phone: data.user.phone || fullPhone,
+          role: data.user.role || "CUSTOMER",
         };
         setAuthenticatedUser(userObj);
 
-        try {
-          const rawAccounts = localStorage.getItem("yolanda_accounts");
-          const accounts = rawAccounts ? JSON.parse(rawAccounts) : [];
-          accounts.push({
-            fullName: userObj.fullName,
-            phone: userObj.phone || "",
-            email: userObj.email,
-            passwordHash: regPassword,
-          });
-          localStorage.setItem("yolanda_accounts", JSON.stringify(accounts));
-        } catch {}
-
         setIsAuthModalOpen(false);
         resetFormState();
         setActiveNavTab("Shop");
         return;
       }
 
-      // Backend failed - try local fallback registration
-      const localRes = registerUser(regFullName, fullPhone, regEmail, regPassword);
-      if (localRes.success) {
-        setIsAuthModalOpen(false);
-        resetFormState();
-        setActiveNavTab("Shop");
-        return;
-      } else {
-        setErrorMsg(data?.error || localRes.error || "Registration failed.");
-      }
+      setErrorMsg(data?.error || "Registration failed. Please check your details and try again.");
     } catch {
-      const localRes = registerUser(regFullName, regPhone, regEmail, regPassword);
       setLoading(false);
-      if (localRes.success) {
-        setIsAuthModalOpen(false);
-        resetFormState();
-        setActiveNavTab("Shop");
-        return;
-      } else {
-        setErrorMsg(localRes.error || "Registration failed.");
-      }
+      setErrorMsg("Unable to connect to the server. Please check your connection and try again.");
     }
   };
 

@@ -441,8 +441,7 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
       const rawAccounts = localStorage.getItem("yolanda_accounts");
       const accounts: StoredAccount[] = rawAccounts ? JSON.parse(rawAccounts) : [];
 
-      const match = accounts.find((a) => {
-        if (a.passwordHash !== password) return false;
+      const accountMatch = accounts.find((a) => {
         if (a.email.toLowerCase() === cleanId) return true;
         if (a.phone && a.phone.toLowerCase() === cleanId) return true;
 
@@ -462,12 +461,24 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
         return false;
       });
 
-      if (!match) {
+      if (!accountMatch) {
+        const isEmail = cleanId.includes("@") || /[a-z]/.test(cleanId);
         return {
           success: false,
-          error: "Invalid credentials. Please enter your valid Phone or Email and Password.",
+          error: isEmail
+            ? "No account found with this email address. Please check your email or register."
+            : "No account found with this phone number. Please check your phone number or register.",
         };
       }
+
+      if (accountMatch.passwordHash !== password) {
+        return {
+          success: false,
+          error: "Incorrect password. Please try again or use Forgot Password.",
+        };
+      }
+
+      const match = accountMatch;
 
       const role = isOfficialAdmin(match.email, match.role) ? "ADMIN" : "CUSTOMER";
 

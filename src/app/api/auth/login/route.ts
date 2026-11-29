@@ -88,7 +88,12 @@ export async function POST(req: Request) {
 
     if (!user) {
       return NextResponse.json(
-        { error: "Invalid credentials. Please enter your valid Phone or Email and Password." },
+        {
+          error: isEmailInput
+            ? "No account found with this email address. Please check your email or register."
+            : "No account found with this phone number. Please check your phone number or register.",
+          field: "identifier",
+        },
         { status: 401 }
       );
     }
@@ -96,7 +101,10 @@ export async function POST(req: Request) {
     const isValid = await bcrypt.compare(password, user.passwordHash);
     if (!isValid) {
       return NextResponse.json(
-        { error: "Invalid credentials. Please enter your valid Phone or Email and Password." },
+        {
+          error: "Incorrect password. Please try again or use Forgot Password.",
+          field: "password",
+        },
         { status: 401 }
       );
     }
