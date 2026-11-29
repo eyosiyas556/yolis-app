@@ -1,6 +1,11 @@
 import { NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import bcrypt from "bcryptjs";
+import {
+  SESSION_COOKIE_NAME,
+  SESSION_COOKIE_OPTIONS,
+  signSessionToken,
+} from "@/lib/session";
 
 const EMAIL_REGEX = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
@@ -109,7 +114,13 @@ export async function POST(req: Request) {
       );
     }
 
-    return NextResponse.json({
+    const token = await signSessionToken({
+      id: user.id,
+      email: user.email,
+      role: user.role,
+    });
+
+    const response = NextResponse.json({
       success: true,
       user: {
         id: user.id,
@@ -119,6 +130,8 @@ export async function POST(req: Request) {
         role: user.role,
       },
     });
+    response.cookies.set(SESSION_COOKIE_NAME, token, SESSION_COOKIE_OPTIONS);
+    return response;
   } catch (error: any) {
     console.error("Login API error:", error);
     return NextResponse.json(

@@ -496,7 +496,7 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  const logoutUser = () => {
+  const logoutUser = async () => {
     setCurrentUser(null);
     setActiveNavTabState("Welcome");
     localStorage.removeItem("yolanda_customer");
@@ -506,6 +506,9 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
     setOrders([]);
     setLastOrder(null);
     setTrackingOrder(null);
+    try {
+      await fetch("/api/auth/logout", { method: "POST", keepalive: true });
+    } catch {}
     if (typeof window !== "undefined") {
       window.location.replace("/");
     }
