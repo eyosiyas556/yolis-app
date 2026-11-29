@@ -1022,7 +1022,6 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
     // Save to local user state
     setOrders((prev) => [newOrder, ...prev]);
     setLastOrder(newOrder);
-    setTrackingOrder(newOrder);
     clearCart();
     setIsCheckoutOpen(false);
     setIsOrderSuccessOpen(true);
