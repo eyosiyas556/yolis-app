@@ -60,7 +60,7 @@ export default function WishlistDrawer() {
             <button
               type="button"
               onClick={() => setIsWishlistOpen(false)}
-              className="w-7 h-7 rounded-full bg-[#FAF6F0] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] flex items-center justify-center transition-colors cursor-pointer"
+              className="w-7 h-7 rounded-full bg-[#FAF6F0] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] flex items-center justify-center transition-colors cursor-pointer"
               aria-label="Close Wishlist"
             >
               <X className="w-4 h-4 stroke-[2.2]" />
@@ -78,7 +78,7 @@ export default function WishlistDrawer() {
           <button
             type="button"
             onClick={() => setIsWishlistOpen(false)}
-            className="w-full py-2.5 px-4 rounded-xl bg-[#4F2D1C] hover:bg-[#2D1C14] text-[#FFFFFF] font-bold text-xs tracking-wide transition-all shadow-md active:scale-98 cursor-pointer"
+            className="w-full py-2.5 px-4 rounded-xl bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] font-bold text-xs tracking-wide transition-all shadow-md active:scale-98 cursor-pointer"
           >
             Explore Salon Catalog
           </button>
@@ -121,7 +121,7 @@ export default function WishlistDrawer() {
               onClick={() => setIsWishlistOpen(false)}
               title="Close (Esc)"
               aria-label="Close Wishlist"
-              className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer"
+              className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer"
             >
               <X className="w-4 h-4 stroke-[2.2]" />
             </button>
@@ -191,7 +191,7 @@ export default function WishlistDrawer() {
                             e.stopPropagation();
                             addToCart(product, 1);
                           }}
-                          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold text-white bg-[#4F2D1C] hover:bg-[#2D1C14] transition-all shadow-xs active:scale-95 cursor-pointer"
+                          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold text-white bg-[#8ec5ff] hover:bg-[#8ec5ff] transition-all shadow-xs active:scale-95 cursor-pointer"
                         >
                           <ShoppingCart className="w-3 h-3" />
                           <span>Add to Cart</span>
@@ -222,7 +222,7 @@ export default function WishlistDrawer() {
               <button
                 type="button"
                 onClick={() => setIsWishlistOpen(false)}
-                className="mt-6 h-10 px-6 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-[#FFFFFF] text-xs font-extrabold shadow-[0_6px_16px_rgba(79,45,28,0.25)] active:scale-95 inline-flex items-center gap-2 transition-all cursor-pointer"
+                className="mt-6 h-10 px-6 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] text-xs font-extrabold shadow-[0_6px_16px_rgba(79,45,28,0.25)] active:scale-95 inline-flex items-center gap-2 transition-all cursor-pointer"
               >
                 <span>Browse Products</span>
                 <ArrowRight className="w-3.5 h-3.5 stroke-[2.2]" />
@@ -239,7 +239,7 @@ export default function WishlistDrawer() {
                   wishlistedProducts.forEach((p) => addToCart(p, 1));
                   setIsWishlistOpen(false);
                 }}
-                className="w-full h-11 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-[#FFFFFF] text-xs sm:text-sm font-extrabold shadow-[0_6px_16px_-3px_rgba(79,45,28,0.30),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.99] flex items-center justify-center gap-2 transition-all cursor-pointer"
+                className="w-full h-11 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] text-xs sm:text-sm font-extrabold shadow-[0_6px_16px_-3px_rgba(79,45,28,0.30),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.99] flex items-center justify-center gap-2 transition-all cursor-pointer"
               >
                 <ShoppingCart className="w-4 h-4" />
                 <span>Add All to Cart</span>

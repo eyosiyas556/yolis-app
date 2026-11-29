@@ -53,7 +53,7 @@ export default function OrderSuccessModal() {
         <div className="pt-2">
           <button
             onClick={() => setIsOrderSuccessOpen(false)}
-            className="w-full py-3 rounded-full bg-[#4F2D1C] hover:bg-[#4F2D1C] text-white shadow-[0_6px_14px_rgba(79,45,28,0.22)] active:scale-[0.98] text-xs font-bold transition flex items-center justify-center gap-2 shadow-md cursor-pointer"
+            className="w-full py-3 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white shadow-[0_6px_14px_rgba(79,45,28,0.22)] active:scale-[0.98] text-xs font-bold transition flex items-center justify-center gap-2 shadow-md cursor-pointer"
           >
             <span>Continue Browsing Equipment</span>
           </button>

@@ -148,7 +148,7 @@ export default function WelcomeView() {
                   <button
                     type="button"
                     onClick={() => setActiveNavTab("My Orders")}
-                    className="h-6 px-2.5 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-[9px] font-bold border border-white/20 shadow-xs whitespace-nowrap shrink-0 cursor-pointer active:scale-[0.98]"
+                    className="h-6 px-2.5 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-[9px] font-bold border border-white/20 shadow-xs whitespace-nowrap shrink-0 cursor-pointer active:scale-[0.98]"
                   >
                     <span>My Orders</span>
                   </button>
@@ -165,7 +165,7 @@ export default function WelcomeView() {
                   <button
                     type="button"
                     onClick={() => openAuthModal("register")}
-                    className="h-6 px-2.5 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-[9px] font-bold shadow-xs whitespace-nowrap shrink-0 transition cursor-pointer active:scale-[0.98]"
+                    className="h-6 px-2.5 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-[9px] font-bold shadow-xs whitespace-nowrap shrink-0 transition cursor-pointer active:scale-[0.98]"
                   >
                     Register
                   </button>
@@ -185,7 +185,7 @@ export default function WelcomeView() {
         )}
 
         {/* ─── DESKTOP HERO (Preserved Full Luxury Layout) ─── */}
-        <div className="hidden md:flex flex-col justify-between w-full bg-[#4F2D1C] rounded-[24px] p-8 lg:p-12 text-[#FAF6F0] relative overflow-hidden min-h-[420px] shadow-lg">
+        <div className="hidden md:flex flex-col justify-between w-full bg-[#8ec5ff] rounded-[24px] p-8 lg:p-12 text-[#FAF6F0] relative overflow-hidden min-h-[420px] shadow-lg">
           <div className="absolute inset-0 bg-gradient-to-r from-[#4F2D1C] via-[#4F2D1C]/85 to-transparent z-10" />
           <div
             className="absolute inset-0 bg-cover bg-right md:bg-center opacity-65 scale-100"
@@ -512,7 +512,7 @@ export default function WelcomeView() {
               <button
                 type="button"
                 onClick={() => openAuthModal("register")}
-                className="w-full py-2.5 sm:py-3 px-3.5 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-[11px] sm:text-xs font-bold transition shadow-[0_4px_12px_rgba(79,45,28,0.20)] cursor-pointer text-center block active:scale-[0.98]"
+                className="w-full py-2.5 sm:py-3 px-3.5 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-[11px] sm:text-xs font-bold transition shadow-[0_4px_12px_rgba(79,45,28,0.20)] cursor-pointer text-center block active:scale-[0.98]"
               >
                 Register Now to Access Catalog
               </button>
@@ -538,7 +538,7 @@ export default function WelcomeView() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
               {hasStep1 && (
                 <div className="bg-[#FAF6F0] rounded-[24px] p-7 sm:p-8 relative space-y-3.5 shadow-xs border border-[#4F2D1C]/10 hover:shadow-md transition-shadow">
-                  <div className="w-10 h-10 rounded-2xl bg-[#4F2D1C] text-white font-bold text-sm flex items-center justify-center shadow-xs">
+                  <div className="w-10 h-10 rounded-2xl bg-[#8ec5ff] text-white font-bold text-sm flex items-center justify-center shadow-xs">
                     1
                   </div>
                   <h4 className="font-sans text-base sm:text-lg font-bold text-[#4F2D1C]">
@@ -552,7 +552,7 @@ export default function WelcomeView() {
 
               {hasStep2 && (
                 <div className="bg-[#FAF6F0] rounded-[24px] p-7 sm:p-8 relative space-y-3.5 shadow-xs border border-[#4F2D1C]/10 hover:shadow-md transition-shadow">
-                  <div className="w-10 h-10 rounded-2xl bg-[#4F2D1C] text-white font-bold text-sm flex items-center justify-center shadow-xs">
+                  <div className="w-10 h-10 rounded-2xl bg-[#8ec5ff] text-white font-bold text-sm flex items-center justify-center shadow-xs">
                     2
                   </div>
                   <h4 className="font-sans text-base sm:text-lg font-bold text-[#4F2D1C]">
@@ -566,7 +566,7 @@ export default function WelcomeView() {
 
               {hasStep3 && (
                 <div className="bg-[#FAF6F0] rounded-[24px] p-7 sm:p-8 relative space-y-3.5 shadow-xs border border-[#4F2D1C]/10 hover:shadow-md transition-shadow">
-                  <div className="w-10 h-10 rounded-2xl bg-[#4F2D1C] text-white font-bold text-sm flex items-center justify-center shadow-xs">
+                  <div className="w-10 h-10 rounded-2xl bg-[#8ec5ff] text-white font-bold text-sm flex items-center justify-center shadow-xs">
                     3
                   </div>
                   <h4 className="font-sans text-base sm:text-lg font-bold text-[#4F2D1C]">
@@ -582,7 +582,7 @@ export default function WelcomeView() {
             <div className="pt-2 text-center">
               <button
                 onClick={() => openAuthModal("register")}
-                className="px-9 py-4 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-sm font-bold transition shadow-[0_6px_14px_rgba(79,45,28,0.22)] hover:shadow-lg inline-flex items-center gap-2.5 cursor-pointer active:scale-[0.98]"
+                className="px-9 py-4 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-sm font-bold transition shadow-[0_6px_14px_rgba(79,45,28,0.22)] hover:shadow-lg inline-flex items-center gap-2.5 cursor-pointer active:scale-[0.98]"
               >
                 <span>Register Now to Access Catalog</span>
                 <ArrowRight className="w-4 h-4" />

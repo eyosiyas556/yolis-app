@@ -543,7 +543,7 @@ export default function AuthModal() {
               }}
               className={`flex-1 py-2 rounded-full text-xs font-bold transition cursor-pointer ${
                 internalMode === "login"
-                  ? "bg-[#4F2D1C] text-white shadow-xs"
+                  ? "bg-[#8ec5ff] text-white shadow-xs"
                   : "text-[#4F2D1C]/50 hover:text-[#4F2D1C]"
               }`}
             >
@@ -559,7 +559,7 @@ export default function AuthModal() {
               }}
               className={`flex-1 py-2 rounded-full text-xs font-bold transition cursor-pointer ${
                 internalMode === "register"
-                  ? "bg-[#4F2D1C] text-white shadow-xs"
+                  ? "bg-[#8ec5ff] text-white shadow-xs"
                   : "text-[#4F2D1C]/50 hover:text-[#4F2D1C]"
               }`}
             >
@@ -641,7 +641,7 @@ export default function AuthModal() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-[0_6px_14px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.98] cursor-pointer disabled:opacity-50 mt-2"
+              className="w-full py-3 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-[0_6px_14px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.98] cursor-pointer disabled:opacity-50 mt-2"
             >
               <span>{loading ? "Signing in..." : "Sign In"}</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -766,7 +766,7 @@ export default function AuthModal() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-[0_6px_14px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.98] cursor-pointer disabled:opacity-50 mt-3"
+              className="w-full py-3 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-[0_6px_14px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.98] cursor-pointer disabled:opacity-50 mt-3"
             >
               <span>{loading ? "Creating Account..." : "Create Account"}</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -797,7 +797,7 @@ export default function AuthModal() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-[0_6px_14px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.98] cursor-pointer disabled:opacity-50 mt-2"
+              className="w-full py-3 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-[0_6px_14px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.98] cursor-pointer disabled:opacity-50 mt-2"
             >
               <span>{loading ? "Sending..." : "Send Verification Code"}</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -937,7 +937,7 @@ export default function AuthModal() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full py-3 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-[0_6px_14px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.98] cursor-pointer disabled:opacity-50 mt-2"
+                  className="w-full py-3 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-[0_6px_14px_rgba(79,45,28,0.22),inset_0_1px_2px_rgba(255,255,255,0.2)] active:scale-[0.98] cursor-pointer disabled:opacity-50 mt-2"
                 >
                   <span>{loading ? "Updating..." : "Save New Password & Sign In"}</span>
                   <CheckCircle2 className="w-3.5 h-3.5" />

@@ -134,7 +134,7 @@ export default function AccountModal() {
           {/* Header Bar */}
           <header className="bg-white px-5 py-3.5 border-b border-[#4F2D1C]/12 flex items-center justify-between gap-3 shrink-0">
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="w-9 h-9 rounded-full bg-[#4F2D1C] text-white flex items-center justify-center font-bold text-xs overflow-hidden shrink-0 shadow-xs ring-2 ring-[#4F2D1C]/10">
+              <div className="w-9 h-9 rounded-full bg-[#8ec5ff] text-white flex items-center justify-center font-bold text-xs overflow-hidden shrink-0 shadow-xs ring-2 ring-[#4F2D1C]/10">
                 {currentUser.avatar ? (
                   <img
                     src={currentUser.avatar}
@@ -157,7 +157,7 @@ export default function AccountModal() {
             <button
               onClick={() => setIsAccountModalOpen(false)}
               aria-label="Close Account Settings"
-              className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-white border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer shrink-0"
+              className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-white border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer shrink-0"
             >
               <X className="w-4 h-4 stroke-[2.2]" />
             </button>
@@ -284,7 +284,7 @@ export default function AccountModal() {
                               }}
                               className={`w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium flex items-center justify-between transition cursor-pointer ${
                                 isSelected
-                                  ? "bg-[#4F2D1C] text-white font-bold"
+                                  ? "bg-[#8ec5ff] text-white font-bold"
                                   : "text-[#4F2D1C] hover:bg-[#FAF6F0]"
                               }`}
                             >
@@ -340,7 +340,7 @@ export default function AccountModal() {
 
                 <button
                   type="submit"
-                  className="px-5 py-2.5 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-xs font-bold transition flex items-center gap-2 shadow-[0_4px_12px_rgba(79,45,28,0.20)] active:scale-[0.98] cursor-pointer"
+                  className="px-5 py-2.5 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition flex items-center gap-2 shadow-[0_4px_12px_rgba(79,45,28,0.20)] active:scale-[0.98] cursor-pointer"
                 >
                   <Save className="w-3.5 h-3.5" />
                   <span>Save Profile</span>

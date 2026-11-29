@@ -96,7 +96,7 @@ export default function TrackOrderModal() {
         <div className="relative z-10 w-full max-w-sm rounded-2xl bg-[#FFFFFF] p-6 text-[#4F2D1C] shadow-2xl border border-[#4F2D1C]/15 text-center space-y-4 animate-in zoom-in-95 duration-200">
           <div className="flex items-center justify-between border-b border-[#4F2D1C]/10 pb-3">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-xs">
+              <div className="w-8 h-8 rounded-lg bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-xs">
                 <Package className="w-4 h-4 stroke-[2.2]" />
               </div>
               <h3 className="font-serif text-base font-extrabold text-[#4F2D1C]">My Orders</h3>
@@ -104,7 +104,7 @@ export default function TrackOrderModal() {
             <button
               type="button"
               onClick={handleClose}
-              className="w-7 h-7 rounded-full bg-[#FAF6F0] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] flex items-center justify-center transition-colors cursor-pointer"
+              className="w-7 h-7 rounded-full bg-[#FAF6F0] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] flex items-center justify-center transition-colors cursor-pointer"
               aria-label="Close"
             >
               <X className="w-4 h-4 stroke-[2.2]" />
@@ -122,7 +122,7 @@ export default function TrackOrderModal() {
           <button
             type="button"
             onClick={handleClose}
-            className="w-full py-2.5 px-4 rounded-xl bg-[#4F2D1C] hover:bg-[#2D1C14] text-[#FFFFFF] font-bold text-xs tracking-wide transition-all shadow-md active:scale-98 cursor-pointer"
+            className="w-full py-2.5 px-4 rounded-xl bg-[#8ec5ff] hover:bg-[#8ec5ff] text-[#FFFFFF] font-bold text-xs tracking-wide transition-all shadow-md active:scale-98 cursor-pointer"
           >
             Explore Salon Catalog
           </button>
@@ -194,7 +194,7 @@ export default function TrackOrderModal() {
           {/* Header Bar */}
           <header className="bg-white px-5 py-3.5 border-b border-[#4F2D1C]/12 flex items-center justify-between gap-3 shrink-0">
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="w-8 h-8 rounded-lg bg-[#4F2D1C] text-[#FFFFFF] flex items-center justify-center shadow-xs shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-[#8ec5ff] text-[#FFFFFF] flex items-center justify-center shadow-xs shrink-0">
                 <Package className="w-4 h-4 stroke-[2.2]" />
               </div>
               <div className="min-w-0">
@@ -209,7 +209,7 @@ export default function TrackOrderModal() {
             <button
               onClick={handleClose}
               aria-label="Close orders modal"
-              className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer shrink-0"
+              className="w-8 h-8 rounded-full bg-[#FFFFFF] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] border border-[#4F2D1C]/12 shadow-2xs active:scale-95 flex items-center justify-center transition-all cursor-pointer shrink-0"
             >
               <X className="w-4 h-4 stroke-[2.5]" />
             </button>
@@ -331,7 +331,7 @@ export default function TrackOrderModal() {
                                 ? "bg-emerald-600 w-full"
                                 : currentStep === 2
                                 ? "bg-amber-600 w-2/3"
-                                : "bg-[#4F2D1C] w-1/3"
+                                : "bg-[#8ec5ff] w-1/3"
                             }`}
                           />
                         </div>
@@ -364,7 +364,7 @@ export default function TrackOrderModal() {
 
                           <button
                             onClick={() => handleBuyAgain(item)}
-                            className="px-3 py-1.5 rounded-full bg-[#FAF6F0] hover:bg-[#4F2D1C] text-[#4F2D1C] hover:text-[#FFFFFF] text-xs font-extrabold transition flex items-center gap-1 shrink-0 cursor-pointer shadow-xs active:scale-95"
+                            className="px-3 py-1.5 rounded-full bg-[#FAF6F0] hover:bg-[#8ec5ff] text-[#4F2D1C] hover:text-[#FFFFFF] text-xs font-extrabold transition flex items-center gap-1 shrink-0 cursor-pointer shadow-xs active:scale-95"
                           >
                             <Repeat className="w-3 h-3" />
                             <span>Buy Again</span>

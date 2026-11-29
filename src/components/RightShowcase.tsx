@@ -22,7 +22,7 @@ export default function RightShowcase() {
   return (
     <aside className="hidden 2xl:flex flex-col gap-4 w-72 shrink-0">
       {/* 1. Category Showcase Card (Mocha) */}
-      <div className="bg-[#4F2D1C] rounded-3xl p-5 text-white flex flex-col justify-between min-h-[220px] relative overflow-hidden shadow-sm">
+      <div className="bg-[#8ec5ff] rounded-3xl p-5 text-white flex flex-col justify-between min-h-[220px] relative overflow-hidden shadow-sm">
         <div className="relative z-10 space-y-1.5">
           <span className="text-[10px] tracking-widest uppercase font-semibold text-[#FAF6F0]/80">
             Salon Essentials
@@ -71,7 +71,7 @@ export default function RightShowcase() {
 
         <button
           onClick={() => setSelectedCategory("Hair Salon Equipment")}
-          className="w-full py-2.5 rounded-full bg-[#4F2D1C] hover:bg-[#2D1C14] text-white text-xs font-bold transition flex items-center justify-center gap-1.5 shadow-xs cursor-pointer active:scale-[0.98]"
+          className="w-full py-2.5 rounded-full bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white text-xs font-bold transition flex items-center justify-center gap-1.5 shadow-xs cursor-pointer active:scale-[0.98]"
         >
           <span>Shop Bundles</span>
           <ArrowRight className="w-3.5 h-3.5" />
@@ -133,14 +133,14 @@ export default function RightShowcase() {
       {/* 4. Footer Accent Pill */}
       <div className="bg-[#FAF6F0] rounded-full p-2.5 px-4 flex items-center justify-between shadow-[0_2px_10px_rgba(79,45,28,0.03)] border border-[#4F2D1C]/10">
         <div className="flex items-center gap-2">
-          <div className="w-6 h-6 rounded-full bg-[#4F2D1C] text-[#FAF6F0] flex items-center justify-center">
+          <div className="w-6 h-6 rounded-full bg-[#8ec5ff] text-[#FAF6F0] flex items-center justify-center">
             <Sparkles className="w-3.5 h-3.5" />
           </div>
           <span className="text-xs font-serif font-bold text-[#4F2D1C]">
             Your Salon Journey Starts Here
           </span>
         </div>
-        <div className="w-6 h-6 rounded-full bg-[#4F2D1C] text-white flex items-center justify-center">
+        <div className="w-6 h-6 rounded-full bg-[#8ec5ff] text-white flex items-center justify-center">
           <ArrowRight className="w-3 h-3" />
         </div>
       </div>

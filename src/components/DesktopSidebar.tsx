@@ -100,7 +100,7 @@ export default function DesktopSidebar() {
                   <span
                     className={`w-7 h-7 rounded-xl flex items-center justify-center transition-all ${
                       isActive
-                        ? "bg-[#4F2D1C] text-white shadow-[inset_1px_1px_2px_rgba(255,255,255,0.3),1px_2px_5px_rgba(79,45,28,0.25)]"
+                        ? "bg-[#8ec5ff] text-white shadow-[inset_1px_1px_2px_rgba(255,255,255,0.3),1px_2px_5px_rgba(79,45,28,0.25)]"
                         : "bg-white text-[#4F2D1C] shadow-[inset_1px_1px_2px_rgba(255,255,255,1),inset_-1px_-1px_2px_rgba(79,45,28,0.07),1px_2px_4px_rgba(79,45,28,0.05)]"
                     }`}
                   >
@@ -136,7 +136,7 @@ export default function DesktopSidebar() {
                     <span
                       className={`w-7 h-7 rounded-xl flex items-center justify-center transition-all ${
                         isActive
-                          ? "bg-[#4F2D1C] text-white shadow-[inset_1px_1px_2px_rgba(255,255,255,0.3),1px_2px_5px_rgba(79,45,28,0.25)]"
+                          ? "bg-[#8ec5ff] text-white shadow-[inset_1px_1px_2px_rgba(255,255,255,0.3),1px_2px_5px_rgba(79,45,28,0.25)]"
                           : "bg-white text-[#4F2D1C] shadow-[inset_1px_1px_2px_rgba(255,255,255,1),inset_-1px_-1px_2px_rgba(79,45,28,0.07),1px_2px_4px_rgba(79,45,28,0.05)]"
                       }`}
                     >
@@ -159,7 +159,7 @@ export default function DesktopSidebar() {
               <div className="pt-2">
                 <button
                   onClick={() => openAuthModal("login")}
-                  className="w-full flex items-center gap-3 px-3.5 py-3 rounded-2xl text-xs font-bold bg-[#4F2D1C] hover:bg-[#2D1C14] text-white shadow-[inset_1.5px_1.5px_3px_rgba(255,255,255,0.25),inset_-1.5px_-1.5px_3px_rgba(0,0,0,0.3),3px_5px_12px_rgba(79,45,28,0.25)] transition-all cursor-pointer active:scale-[0.98]"
+                  className="w-full flex items-center gap-3 px-3.5 py-3 rounded-2xl text-xs font-bold bg-[#8ec5ff] hover:bg-[#8ec5ff] text-white shadow-[inset_1.5px_1.5px_3px_rgba(255,255,255,0.25),inset_-1.5px_-1.5px_3px_rgba(0,0,0,0.3),3px_5px_12px_rgba(79,45,28,0.25)] transition-all cursor-pointer active:scale-[0.98]"
                 >
                   <span className="w-7 h-7 rounded-xl bg-white/15 flex items-center justify-center text-[#FAF6F0] shadow-[inset_1px_1px_2px_rgba(255,255,255,0.2)]">
                     <Lock className="w-3.5 h-3.5" />
@@ -177,7 +177,7 @@ export default function DesktopSidebar() {
         {currentUser ? (
           /* Active User Profile Pill (Claymorphic) */
           <div className="bg-[#FAF6F0] rounded-2xl p-3.5 border border-white/60 shadow-[inset_2px_2px_5px_rgba(255,255,255,0.9),inset_-2px_-2px_5px_rgba(79,45,28,0.09),3px_5px_12px_rgba(79,45,28,0.07)] flex flex-col items-center gap-2">
-            <div className="w-11 h-11 rounded-full bg-[#4F2D1C] text-white font-bold text-xs flex items-center justify-center border-2 border-white shadow-xs">
+            <div className="w-11 h-11 rounded-full bg-[#8ec5ff] text-white font-bold text-xs flex items-center justify-center border-2 border-white shadow-xs">
               {currentUser.fullName.slice(0, 2).toUpperCase()}
             </div>
             <div className="text-center w-full">

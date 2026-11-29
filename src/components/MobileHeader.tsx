@@ -96,7 +96,7 @@ export default function MobileHeader({ isWelcomePreview }: { isWelcomePreview?: 
               <button
                 type="button"
                 onClick={() => setIsCartOpen(true)}
-                className="relative h-9 px-2.5 sm:px-3 rounded-full bg-[#2D1C14]/80 hover:bg-[#2D1C14] border border-white/10 text-[#FFFFFF] shadow-xs active:scale-95 flex items-center gap-1.5 text-xs font-extrabold transition-transform cursor-pointer"
+                className="relative h-9 px-2.5 sm:px-3 rounded-full bg-[#2D1C14]/80 hover:bg-[#8ec5ff] border border-white/10 text-[#FFFFFF] shadow-xs active:scale-95 flex items-center gap-1.5 text-xs font-extrabold transition-transform cursor-pointer"
               >
                 <ShoppingCart className="w-3.5 h-3.5 text-white" />
                 <span className="hidden xs:inline">Cart</span>
@@ -178,7 +178,7 @@ export default function MobileHeader({ isWelcomePreview }: { isWelcomePreview?: 
               <nav className="space-y-1">
                 {currentUser && (
                   <div className="px-3 py-2 bg-white rounded-xl mb-2.5 flex items-center gap-2.5 shadow-2xs border border-[#4F2D1C]/10">
-                    <div className="w-8 h-8 rounded-full bg-[#4F2D1C] text-white font-bold flex items-center justify-center text-xs shrink-0 overflow-hidden">
+                    <div className="w-8 h-8 rounded-full bg-[#8ec5ff] text-white font-bold flex items-center justify-center text-xs shrink-0 overflow-hidden">
                       {currentUser.avatar ? (
                         <img src={currentUser.avatar} alt={currentUser.fullName} className="w-full h-full object-cover" />
                       ) : (
@@ -257,7 +257,7 @@ export default function MobileHeader({ isWelcomePreview }: { isWelcomePreview?: 
                       setIsDrawerOpen(false);
                       openAuthModal("register");
                     }}
-                    className="flex-1 py-2 rounded-xl text-xs font-bold text-white bg-[#4F2D1C] hover:bg-[#2D1C14] transition cursor-pointer text-center shadow-xs active:scale-[0.98]"
+                    className="flex-1 py-2 rounded-xl text-xs font-bold text-white bg-[#8ec5ff] hover:bg-[#8ec5ff] transition cursor-pointer text-center shadow-xs active:scale-[0.98]"
                   >
                     Register
                   </button>
