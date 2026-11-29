@@ -30,21 +30,6 @@ function HomePageContent() {
 
   // Admins must strictly only see the Admin Portal — never the customer storefront
   useEffect(() => {
-    try {
-      const stored = typeof window !== "undefined" ? localStorage.getItem("yolanda_customer") : null;
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        const isStoredAdmin =
-          parsed?.role === "ADMIN" ||
-          parsed?.email?.toLowerCase() === "yolandabeauty@gmail.com" ||
-          parsed?.email?.toLowerCase() === "admin@yolandabeauty.com";
-        if (isStoredAdmin) {
-          router.replace("/admin");
-          return;
-        }
-      }
-    } catch {}
-
     const isCurrentAdmin =
       currentUser?.role === "ADMIN" ||
       currentUser?.email?.toLowerCase() === "yolandabeauty@gmail.com" ||

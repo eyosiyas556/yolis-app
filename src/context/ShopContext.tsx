@@ -343,47 +343,72 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  // Load user from localStorage on mount & seed demo account if empty
+  // Load user from localStorage on mount & verify admin server session
   useEffect(() => {
-    try {
-      const stored = localStorage.getItem("yolanda_customer");
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        if (isOfficialAdmin(parsed.email, parsed.role)) {
-          parsed.role = "ADMIN";
-          localStorage.setItem("yolanda_customer", JSON.stringify(parsed));
-        }
-        setCurrentUser(parsed);
-        if (parsed.role !== "ADMIN") {
-          const savedTab = localStorage.getItem("yolanda_active_tab");
-          setActiveNavTab(savedTab || "Shop");
-        }
-      }
-      const rawAccounts = localStorage.getItem("yolanda_accounts");
-      if (!rawAccounts) {
-        const defaultAccounts: StoredAccount[] = [
-          {
-            fullName: "Yolanda Admin",
-            phone: "+251948325861",
-            email: "yolandabeauty@gmail.com",
-            passwordHash: "admin123",
-            role: "ADMIN",
-          },
-        ];
-        localStorage.setItem("yolanda_accounts", JSON.stringify(defaultAccounts));
-      } else {
-        try {
-          const accounts: StoredAccount[] = JSON.parse(rawAccounts);
-          const filtered = accounts.filter((a) => a.role === "ADMIN" || a.email.toLowerCase() === "admin@yolandabeauty.com" || a.email.toLowerCase() === "yolandabeauty@gmail.com");
-          localStorage.setItem("yolanda_accounts", JSON.stringify(filtered));
-        } catch {}
-      }
-    } catch {
-      // ignore
-    } finally {
-      setIsAuthLoading(false);
-    }
+    let isAsyncAdminCheck = false;
 
+    const initAuth = async () => {
+      try {
+        const stored = localStorage.getItem("yolanda_customer");
+        if (stored) {
+          const parsed = JSON.parse(stored);
+          if (isOfficialAdmin(parsed.email, parsed.role)) {
+            isAsyncAdminCheck = true;
+            try {
+              const res = await fetch("/api/auth/session");
+              const data = await res.json();
+              if (res.ok && data?.authenticated && data?.user?.role === "ADMIN") {
+                parsed.role = "ADMIN";
+                localStorage.setItem("yolanda_customer", JSON.stringify(parsed));
+                setCurrentUser(parsed);
+              } else {
+                localStorage.removeItem("yolanda_customer");
+                localStorage.removeItem("yolanda_active_tab");
+                setCurrentUser(null);
+                setActiveNavTabState("Welcome");
+              }
+            } catch {
+              localStorage.removeItem("yolanda_customer");
+              setCurrentUser(null);
+              setActiveNavTabState("Welcome");
+            } finally {
+              setIsAuthLoading(false);
+            }
+          } else {
+            setCurrentUser(parsed);
+            const savedTab = localStorage.getItem("yolanda_active_tab");
+            setActiveNavTab(savedTab || "Shop");
+          }
+        }
+        const rawAccounts = localStorage.getItem("yolanda_accounts");
+        if (!rawAccounts) {
+          const defaultAccounts: StoredAccount[] = [
+            {
+              fullName: "Yolanda Admin",
+              phone: "+251948325861",
+              email: "yolandabeauty@gmail.com",
+              passwordHash: "admin123",
+              role: "ADMIN",
+            },
+          ];
+          localStorage.setItem("yolanda_accounts", JSON.stringify(defaultAccounts));
+        } else {
+          try {
+            const accounts: StoredAccount[] = JSON.parse(rawAccounts);
+            const filtered = accounts.filter((a) => a.role === "ADMIN" || a.email.toLowerCase() === "admin@yolandabeauty.com" || a.email.toLowerCase() === "yolandabeauty@gmail.com");
+            localStorage.setItem("yolanda_accounts", JSON.stringify(filtered));
+          } catch {}
+        }
+      } catch {
+        // ignore
+      } finally {
+        if (!isAsyncAdminCheck) {
+          setIsAuthLoading(false);
+        }
+      }
+    };
+
+    initAuth();
     refreshProducts();
     refreshCategories();
     refreshWelcomeSettings();
