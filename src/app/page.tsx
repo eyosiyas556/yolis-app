@@ -72,7 +72,7 @@ function HomePageContent() {
   }
 
   return (
-    <div className="h-screen w-screen overflow-hidden flex flex-col bg-[#FAF6F0] text-[#4F2D1C]">
+    <div className="h-dvh w-full overflow-hidden flex flex-col bg-[#FAF6F0] text-[#4F2D1C]">
       {/* Mobile Header (Fixed at top for visitor/welcome view) */}
       {isWelcomeView && (
         <div className="lg:hidden shrink-0">

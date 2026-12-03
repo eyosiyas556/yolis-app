@@ -333,7 +333,9 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
       role: isAdmin ? "ADMIN" : user.role || "CUSTOMER",
     };
     setCurrentUser(finalUser);
-    localStorage.setItem("yolanda_customer", JSON.stringify(finalUser));
+    try {
+      localStorage.setItem("yolanda_customer", JSON.stringify(finalUser));
+    } catch {}
     setIsAuthModalOpen(false);
 
     if (isAdmin && typeof window !== "undefined") {
@@ -525,8 +527,10 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
   const logoutUser = async () => {
     setCurrentUser(null);
     setActiveNavTabState("Welcome");
-    localStorage.removeItem("yolanda_customer");
-    localStorage.removeItem("yolanda_active_tab");
+    try {
+      localStorage.removeItem("yolanda_customer");
+      localStorage.removeItem("yolanda_active_tab");
+    } catch {}
     setCart([]);
     setWishlistIds([]);
     setOrders([]);
