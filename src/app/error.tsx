@@ -3,6 +3,7 @@
 import React from "react";
 
 export default function GlobalPageError({
+  error,
   reset,
 }: {
   error: Error & { digest?: string };
@@ -15,6 +16,11 @@ export default function GlobalPageError({
         <p className="text-xs text-[#4F2D1C]/70">
           Something interrupted loading this page. Tap below to try again.
         </p>
+        {error?.message && (
+          <p className="text-[11px] font-mono bg-[#FAF6F0] text-red-700 p-2.5 rounded-xl break-words text-left">
+            {error.message}
+          </p>
+        )}
         <div className="flex gap-2 justify-center">
           <button
             type="button"

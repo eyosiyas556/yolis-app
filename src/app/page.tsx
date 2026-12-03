@@ -39,14 +39,6 @@ function HomePageContent() {
     }
   }, [currentUser, isAuthLoading, router]);
 
-  const isCurrentAdmin =
-    currentUser?.role === "ADMIN" ||
-    currentUser?.email?.toLowerCase() === "yolandabeauty@gmail.com" ||
-    currentUser?.email?.toLowerCase() === "admin@yolandabeauty.com";
-  if (!isAuthLoading && isCurrentAdmin) {
-    return <HomeSkeleton />;
-  }
-
   // Synchronous check for stored customer session to prevent welcome page flicker on refresh
   const [hasStoredCustomer] = useState<boolean>(() => {
     if (typeof window !== "undefined") {
@@ -60,6 +52,14 @@ function HomePageContent() {
     }
     return false;
   });
+
+  const isCurrentAdmin =
+    currentUser?.role === "ADMIN" ||
+    currentUser?.email?.toLowerCase() === "yolandabeauty@gmail.com" ||
+    currentUser?.email?.toLowerCase() === "admin@yolandabeauty.com";
+  if (!isAuthLoading && isCurrentAdmin) {
+    return <HomeSkeleton />;
+  }
 
   const isCustomerLoggedIn = Boolean(currentUser && currentUser.role !== "ADMIN") || (isAuthLoading && hasStoredCustomer);
 
