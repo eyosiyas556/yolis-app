@@ -1,8 +1,8 @@
 "use client";
 
-import React, { Suspense, useState, useEffect } from "react";
-import { useSearchParams, useRouter } from "next/navigation";
-import { ShopProvider, useShop } from "../context/ShopContext";
+import React, { Suspense } from "react";
+import { useSearchParams } from "next/navigation";
+import { useShop } from "../context/ShopContext";
 import DesktopHeader from "../components/DesktopHeader";
 import MobileHeader from "../components/MobileHeader";
 import WelcomeView from "../components/WelcomeView";
@@ -11,7 +11,6 @@ import TrustBadges from "../components/TrustBadges";
 import ProductGrid from "../components/ProductGrid";
 import StoreFooter from "../components/StoreFooter";
 import MobileHomeView from "../components/MobileHomeView";
-import HomeSkeleton from "../components/HomeSkeleton";
 import ProductDetailModal from "../components/ProductDetailModal";
 import CartDrawer from "../components/CartDrawer";
 import WishlistDrawer from "../components/WishlistDrawer";
@@ -23,53 +22,16 @@ import MobileBottomNav from "../components/MobileBottomNav";
 import AuthModal from "../components/AuthModal";
 
 function HomePageContent() {
-  const router = useRouter();
-  const { currentUser, isAuthLoading, activeNavTab } = useShop();
+  const { currentUser, activeNavTab } = useShop();
   const searchParams = useSearchParams();
   const isWelcomePreview = searchParams.get("preview") === "welcome";
 
-  // Admins must strictly only see the Admin Portal — never the customer storefront
-  useEffect(() => {
-    const isCurrentAdmin =
-      currentUser?.role === "ADMIN" ||
-      currentUser?.email?.toLowerCase() === "yolandabeauty@gmail.com" ||
-      currentUser?.email?.toLowerCase() === "admin@yolandabeauty.com";
-    if (!isAuthLoading && isCurrentAdmin) {
-      router.replace("/admin");
-    }
-  }, [currentUser, isAuthLoading, router]);
-
-  // Synchronous check for stored customer session to prevent welcome page flicker on refresh
-  const [hasStoredCustomer] = useState<boolean>(() => {
-    if (typeof window !== "undefined") {
-      try {
-        const stored = localStorage.getItem("yolanda_customer");
-        if (stored) {
-          const parsed = JSON.parse(stored);
-          return Boolean(parsed && parsed.role !== "ADMIN");
-        }
-      } catch {}
-    }
-    return false;
-  });
-
-  const isCurrentAdmin =
-    currentUser?.role === "ADMIN" ||
-    currentUser?.email?.toLowerCase() === "yolandabeauty@gmail.com" ||
-    currentUser?.email?.toLowerCase() === "admin@yolandabeauty.com";
-  if (!isAuthLoading && isCurrentAdmin) {
-    return <HomeSkeleton />;
-  }
-
-  const isCustomerLoggedIn = Boolean(currentUser && currentUser.role !== "ADMIN") || (isAuthLoading && hasStoredCustomer);
-
-  // When unauthenticated, show Welcome page. If logged-in customer, show their active tab unless explicitly in welcome preview
-  const isWelcomeView = Boolean(isWelcomePreview) || (!isCustomerLoggedIn && (activeNavTab === "Welcome" || !currentUser));
-
-  // While auth is hydrating on browser refresh, show HomeSkeleton for logged-in customers so it smoothly transitions to shop
-  if (isAuthLoading && isCustomerLoggedIn) {
-    return <HomeSkeleton />;
-  }
+  // Always land on Welcome page when visiting / unless a signed-in customer switches to Shop
+  const isWelcomeView =
+    Boolean(isWelcomePreview) ||
+    !currentUser ||
+    currentUser.role === "ADMIN" ||
+    activeNavTab === "Welcome";
 
   return (
     <div className="h-dvh w-full overflow-hidden flex flex-col bg-[#FAF6F0] text-[#4F2D1C]">

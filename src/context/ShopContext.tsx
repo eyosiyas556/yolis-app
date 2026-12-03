@@ -365,8 +365,6 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
                 setCurrentUser(parsed);
               } else {
                 setCurrentUser(parsed);
-                const savedTab = localStorage.getItem("yolanda_active_tab");
-                setActiveNavTab(savedTab || "Shop");
               }
             } else {
               localStorage.removeItem("yolanda_customer");
@@ -587,21 +585,7 @@ export function ShopProvider({ children }: { children: React.ReactNode }) {
   });
   const [isWishlistOpen, setIsWishlistOpen] = useState(false);
   
-  const [activeNavTab, setActiveNavTabState] = useState(() => {
-    if (typeof window !== "undefined") {
-      try {
-        const stored = localStorage.getItem("yolanda_customer");
-        if (stored) {
-          const parsed = JSON.parse(stored);
-          if (parsed && parsed.role !== "ADMIN") {
-            const saved = localStorage.getItem("yolanda_active_tab");
-            return saved || "Shop";
-          }
-        }
-      } catch {}
-    }
-    return "Welcome";
-  });
+  const [activeNavTab, setActiveNavTabState] = useState("Welcome");
 
   const setActiveNavTab = (tab: string) => {
     setActiveNavTabState(tab);
